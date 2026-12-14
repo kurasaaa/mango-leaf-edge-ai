@@ -14,20 +14,20 @@ This is an edge-AI diagnostic prototype, not an agronomically validated diagnost
 
 A photographed mango leaf is classified into one of 8 classes (Anthracnose, Bacterial Canker, Cutting Weevil, Die Back, Gall Midge, Healthy, Powdery Mildew, Sooty Mould). For non-healthy leaves the system also estimates the share of visibly affected leaf area, maps it to a Low / Moderate / High grade, and shows a Grad-CAM heat-map of the evidence the CNN used. Everything runs on the Pi, offline, through a Flask dashboard. Scans are stored in SQLite.
 
-Results below come from the saved reports (`reports/final_system_check.md`, `reports/metrics.json`, `reports/tflite_comparison.md`, `reports/threshold_analysis.md`, `reports/benchmark_*.md`, `reports/pi_check.md`).
+Results below come from the project's own evaluation, benchmark and Pi check runs.
 
-| | Result | Evidence |
-|---|---|---|
-| Dataset | 4,000 JPGs, 8 balanced classes x 500, 0 corrupt; 21 byte-identical copies; 1,630 images in 585 near-duplicate groups; group-aware split 2,798 / 601 / 601 | `reports/dataset_audit.md` |
-| Keras MobileNetV2, test split | accuracy 0.9967, macro-F1 0.9967, 2 errors / 601 | `reports/metrics.json`, `reports/confusion_matrix.png` |
-| Deployed TFLite float16 (4.5 MB), test split | accuracy 0.9967, macro-F1 0.9967, 100 % agreement with Keras | `reports/tflite_comparison.md` |
-| Validation-selected confidence threshold | 0.9913; on test: 95.2 % accepted, 100 % of accepted correct, both errors rejected | `reports/threshold_analysis.md` |
-| Segmentation / affected area | 599/601 test images segmented (2 explicit failures); Healthy baseline median 0.1 %; no ground truth, so unvalidated | `reports/segmentation/` |
-| Simulation | 601 test images + 7 synthetic hard cases, 0 unhandled errors | `reports/simulation_report.md` |
-| Tests | 66 pytest passed on the laptop; 57 passed + 2 skipped in a TensorFlow-free environment; 63 passed + 3 skipped on the Pi; dashboard 29/29 HTTP checks | `reports/final_system_check.md` |
-| Laptop latency (not Pi) | TFLite inference median 5.31 ms, total median 14.65 ms | `reports/benchmark_kurasa.md` |
-| Raspberry Pi 4 Model B Rev 1.5 latency | inference median 33.11 ms, total median 66.93 ms (100 trials, 4 threads); RSS 98.0 MB after model load, 113.6 MB at end | `reports/benchmark_kurasa-pi.md` |
-| Pi + USB webcam | live capture through the dashboard PASS, 7/7 routes PASS; power check reported 0x0 (final check) and 0x50000 under-voltage on the earlier 2026-10-01 check | `reports/final_system_check.md`, `reports/pi_check.md` |
+| | Result |
+|---|---|
+| Dataset | 4,000 JPGs, 8 balanced classes x 500, 0 corrupt; 21 byte-identical copies; 1,630 images in 585 near-duplicate groups; group-aware split 2,798 / 601 / 601 |
+| Keras MobileNetV2, test split | accuracy 0.9967, macro-F1 0.9967, 2 errors / 601 |
+| Deployed TFLite float16 (4.5 MB), test split | accuracy 0.9967, macro-F1 0.9967, 100 % agreement with Keras |
+| Validation-selected confidence threshold | 0.9913; on test: 95.2 % accepted, 100 % of accepted correct, both errors rejected |
+| Segmentation / affected area | 599/601 test images segmented (2 explicit failures); Healthy baseline median 0.1 %; no ground truth, so unvalidated |
+| Simulation | 601 test images + 7 synthetic hard cases, 0 unhandled errors |
+| Tests | 66 pytest passed on the laptop; 57 passed + 2 skipped in a TensorFlow-free environment; 63 passed + 3 skipped on the Pi; dashboard 29/29 HTTP checks |
+| Laptop latency (not Pi) | TFLite inference median 5.31 ms, total median 14.65 ms |
+| Raspberry Pi 4 Model B Rev 1.5 latency | inference median 33.11 ms, total median 66.93 ms (100 trials, 4 threads); RSS 98.0 MB after model load, 113.6 MB at end |
+| Pi + USB webcam | live capture through the dashboard PASS, 7/7 routes PASS; power check reported 0x0 (final check) and 0x50000 under-voltage on the earlier 2026-10-01 check |
 
 The accuracy is an in-distribution figure: each class in the dataset was photographed in separate sessions, so expect lower performance on your own webcam images (see Limitations).
 
@@ -175,7 +175,7 @@ Webcam notes: most USB webcams are fixed-focus, so keep the leaf at least about 
 The dataset (`dataset/paho leabes/<class>/*.jpg`, 4,000 images) is not in this repository; set `paths.dataset_dir` in `config/config.yaml` to your copy. The class is the parent folder name. The Keras checkpoints (about 24 MB each) are not committed either. The deployed TFLite models are committed in `models/tflite/` so the dashboard and inference run without retraining.
 
 ```bash
-python tools/audit_dataset.py            # dataset audit -> reports/dataset_audit.md
+python tools/audit_dataset.py            # dataset audit -> reports/audit/
 python -m src.dataset --make-splits      # data/splits/{train,val,test}.csv (images are not copied)
 python -m src.train                      # -> models/keras/*, models/model_info.json
 python -m src.evaluate                   # test-split metrics
@@ -196,7 +196,7 @@ python tools/benchmark.py --trials 100 --threads 4
 python tools/pi_check.py             # on the Pi: webcam, dashboard, power/throttling
 ```
 
-Measured results (laptop and Pi) are listed in section 1. Distinctions kept from `reports/final_system_check.md`:
+Measured results (laptop and Pi) are listed in section 1. Distinctions kept from the final system check:
 
 - Measured on a Raspberry Pi 4: benchmark, pytest (63 passed, 3 skipped), simulation of 24 images (0 unhandled errors), dashboard routes (7/7), webcam capture.
 - Real webcam classification is preliminary only: 3 captures of one leaf that looks healthy, all predicted Healthy at confidence 0.9998-0.9999; not expert-confirmed.
@@ -213,7 +213,7 @@ Measured results (laptop and Pi) are listed in section 1. Distinctions kept from
 - Quality gates are heuristics tuned on dataset images; `multiple_leaves` fires on 3/601 single-leaf validation images.
 - Controlled indoor lighting only; no environmental data.
 
-Planned (from `reports/final_system_check.md`): collect labelled webcam captures and re-select the threshold, build and document the lighting stand, validate severity against manual measurements, optionally test real Telegram notifications.
+Planned: collect labelled webcam captures and re-select the threshold, build and document the lighting stand, validate severity against manual measurements, optionally test real Telegram notifications.
 
 ## 12. Repository Structure
 
@@ -228,6 +228,6 @@ web/               templates/, static/ (dashboard)
 tools/             audit_dataset, make_samples, segmentation_review, smoke_test, simulate, benchmark,
                    dashboard_check, pi_check, generate_report, restart_dashboard.sh
 tests/             pytest suite
-reports/           generated evidence (audit, metrics, figures, simulation, Pi checks, final_system_check.md)
+reports/audit/     duplicate_pairs.csv, excluded_images.csv (read by `python -m src.dataset --make-splits`); other generated reports are not tracked
 .env.example, requirements.txt, requirements-pi.txt
 ```

@@ -37,3 +37,12 @@ conduct/
 *.docx
 *.pdf
 models/tflite/mango_leaf_mobilenetv2_float16.tflite
+
+# --- documentation and generated reports: only the root README.md is tracked ---
+*.md
+!/README.md
+reports/*
+!reports/audit/
+reports/audit/*
+!reports/audit/duplicate_pairs.csv
+!reports/audit/excluded_images.csv
