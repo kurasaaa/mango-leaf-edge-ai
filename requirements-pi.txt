@@ -1,0 +1,11 @@
+# Raspberry Pi runtime (Raspberry Pi OS 64-bit / Bookworm, Python 3.11). NO TensorFlow needed:
+# inference and Grad-CAM run on the TFLite interpreter + NumPy.
+ai-edge-litert              # TFLite interpreter wheel for aarch64
+numpy
+opencv-python-headless      # or: sudo apt install python3-opencv (then remove this line)
+Flask
+waitress                    # production WSGI server (optional; falls back to Flask's server)
+PyYAML
+Pillow
+psutil
+pytest                      # to run the test suite on the Pi

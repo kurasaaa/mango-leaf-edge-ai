@@ -1,0 +1,153 @@
+{
+  "status": "PASS",
+  "server_startup_s": 1.0,
+  "analyze_request_ms_this_machine": 232.8,
+  "checks": [
+    {
+      "check": "server starts; /api/status",
+      "result": "PASS",
+      "detail": "{}"
+    },
+    {
+      "check": "GET /",
+      "result": "PASS",
+      "detail": "200"
+    },
+    {
+      "check": "GET /history",
+      "result": "PASS",
+      "detail": "200"
+    },
+    {
+      "check": "GET /summary",
+      "result": "PASS",
+      "detail": "200"
+    },
+    {
+      "check": "GET /static/app.js",
+      "result": "PASS",
+      "detail": "200"
+    },
+    {
+      "check": "GET /static/style.css",
+      "result": "PASS",
+      "detail": "200"
+    },
+    {
+      "check": "live MJPEG feed (/video_feed)",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "snapshot JPEG",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "analyze without capture -> 400 with message",
+      "result": "PASS",
+      "detail": "b'{\"error\":\"Nothing to analyze. Capture a leaf first (or upload an image).\",\"ok\":false}\\n'"
+    },
+    {
+      "check": "capture",
+      "result": "PASS",
+      "detail": "b'{\"message\":\"Leaf captured. Check the preview, then Analyze or Retake.\",\"ok\":true}\\n'"
+    },
+    {
+      "check": "captured preview",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "retake",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "analyze captured image",
+      "result": "PASS",
+      "detail": "b'{\"ok\":true,\"result\":{\"confidence\":0.9999234667401692,\"confidence_threshold\":0.9913,\"explanation\":{\"available\":true,\"explained_class\":\"Anthracnose\",\"method\":\"Grad-CAM computed on-device from the TFLite'"
+    },
+    {
+      "check": "result has class/confidence/uncertainty/severity/explanation/timings",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Grad-CAM explanation generated",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "saved explanation image served",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "saved original image served",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "saved segmentation image served",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "analyze uploaded image",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "corrupt upload -> 400 readable error",
+      "result": "PASS",
+      "detail": "b'{\"error\":\"Uploaded data is not a decodable image (supported: JPG, PNG, BMP, WEBP).\",\"ok\":false}\\n'"
+    },
+    {
+      "check": "history lists both scans",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "scan detail from database",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "scan detail page",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "summary statistics",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "unknown scan -> 404",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "wrong camera index: server still starts, error reported",
+      "result": "PASS",
+      "detail": "{'camera': 'Camera unavailable. Check USB connection or select another camera index. (index 9 could not be opened)'}"
+    },
+    {
+      "check": "wrong camera index: capture -> 503 'Camera unavailable...'",
+      "result": "PASS",
+      "detail": "b'{\"error\":\"Camera unavailable. Check USB connection or select another camera index. (index 9 could not be opened)\",\"ok\":false}\\n'"
+    },
+    {
+      "check": "wrong camera index: page still loads",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "wrong camera index: upload analysis still works",
+      "result": "PASS",
+      "detail": ""
+    }
+  ],
+  "physical_webcam": "NOT TESTED - Raspberry Pi/webcam unavailable in current environment."
+}

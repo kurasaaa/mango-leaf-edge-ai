@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "seconds": 29.2,
+  "steps": [
+    {
+      "step": "labels + split manifests",
+      "status": "PASS",
+      "seconds": 0.0,
+      "detail": {
+        "classes": 8,
+        "train": 2798,
+        "val": 601
+      }
+    },
+    {
+      "step": "train tiny subset (1+1 epochs)",
+      "status": "PASS",
+      "seconds": 18.5,
+      "detail": {
+        "model_version": "mobilenetv2-20260930-4101ad97-smoke",
+        "train_images": 64,
+        "best_val_loss": 1.6648917198181152
+      }
+    },
+    {
+      "step": "evaluate",
+      "status": "PASS",
+      "seconds": 1.8,
+      "detail": {
+        "n": 24,
+        "accuracy": 0.458,
+        "note": "tiny model - accuracy meaningless"
+      }
+    },
+    {
+      "step": "convert to TFLite (float16)",
+      "status": "PASS",
+      "seconds": 8.5,
+      "detail": {
+        "float16": "mango_leaf_mobilenetv2_float16.tflite"
+      }
+    },
+    {
+      "step": "inference + segmentation + severity + Grad-CAM + database",
+      "status": "PASS",
+      "seconds": 0.2,
+      "detail": {
+        "predicted": "Gall Midge",
+        "confidence": 0.276,
+        "status": "uncertain",
+        "severity_available": true,
+        "affected_pct": 59.78,
+        "db_id": 1,
+        "inference_ms": 5.22
+      }
+    }
+  ]
+}

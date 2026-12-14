@@ -1,0 +1,95 @@
+{
+  "Anthracnose": {
+    "n": 30,
+    "segmentation_failures": 0,
+    "failure_rate": 0.0,
+    "failure_reasons": {},
+    "severity_available": 30,
+    "affected_pct_median": 92.7,
+    "affected_pct_iqr": [
+      59.7,
+      98.3
+    ]
+  },
+  "Bacterial Canker": {
+    "n": 30,
+    "segmentation_failures": 0,
+    "failure_rate": 0.0,
+    "failure_reasons": {},
+    "severity_available": 29,
+    "affected_pct_median": 16.4,
+    "affected_pct_iqr": [
+      9.3,
+      25.4
+    ]
+  },
+  "Cutting Weevil": {
+    "n": 30,
+    "segmentation_failures": 0,
+    "failure_rate": 0.0,
+    "failure_reasons": {},
+    "severity_available": 0,
+    "affected_pct_median": null,
+    "affected_pct_iqr": null
+  },
+  "Die Back": {
+    "n": 30,
+    "segmentation_failures": 0,
+    "failure_rate": 0.0,
+    "failure_reasons": {},
+    "severity_available": 30,
+    "affected_pct_median": 100.0,
+    "affected_pct_iqr": [
+      100.0,
+      100.0
+    ]
+  },
+  "Gall Midge": {
+    "n": 30,
+    "segmentation_failures": 0,
+    "failure_rate": 0.0,
+    "failure_reasons": {},
+    "severity_available": 30,
+    "affected_pct_median": 24.6,
+    "affected_pct_iqr": [
+      14.8,
+      36.6
+    ]
+  },
+  "Healthy": {
+    "n": 30,
+    "segmentation_failures": 0,
+    "failure_rate": 0.0,
+    "failure_reasons": {},
+    "severity_available": 30,
+    "affected_pct_median": 0.4,
+    "affected_pct_iqr": [
+      0.1,
+      2.3
+    ]
+  },
+  "Powdery Mildew": {
+    "n": 30,
+    "segmentation_failures": 0,
+    "failure_rate": 0.0,
+    "failure_reasons": {},
+    "severity_available": 30,
+    "affected_pct_median": 16.4,
+    "affected_pct_iqr": [
+      7.4,
+      33.6
+    ]
+  },
+  "Sooty Mould": {
+    "n": 30,
+    "segmentation_failures": 0,
+    "failure_rate": 0.0,
+    "failure_reasons": {},
+    "severity_available": 30,
+    "affected_pct_median": 23.1,
+    "affected_pct_iqr": [
+      10.0,
+      34.4
+    ]
+  }
+}

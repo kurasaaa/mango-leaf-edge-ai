@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Scan #{{ scan_id }}{% endblock %}
+{% block content %}
+<section class="card">
+  <h2>Scan #{{ scan_id }} <a href="/history" class="small">&larr; back to history</a></h2>
+  <div id="result" class="result empty">Loading&hellip;</div>
+</section>
+{% endblock %}
+{% block scripts %}
+<script>
+  window.EXPLANATION_TEXT = {{ explanation_text|tojson }};
+  initScanDetail({{ scan_id }});
+</script>
+{% endblock %}

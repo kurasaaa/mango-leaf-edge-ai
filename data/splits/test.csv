@@ -1,0 +1,602 @@
+path,label,class_index,group
+dataset/paho leabes/Anthracnose/20211008_124310 (Custom).jpg,Anthracnose,0,6
+dataset/paho leabes/Anthracnose/20211008_125127 (Custom).jpg,Anthracnose,0,33
+dataset/paho leabes/Anthracnose/20211011_133430 (Custom).jpg,Anthracnose,0,49
+dataset/paho leabes/Anthracnose/20211011_133431 (Custom).jpg,Anthracnose,0,49
+dataset/paho leabes/Anthracnose/20211011_133751 (Custom).jpg,Anthracnose,0,53
+dataset/paho leabes/Anthracnose/20211011_133809 (Custom).jpg,Anthracnose,0,56
+dataset/paho leabes/Anthracnose/20211011_134439 (Custom).jpg,Anthracnose,0,71
+dataset/paho leabes/Anthracnose/20211011_134441 (Custom).jpg,Anthracnose,0,71
+dataset/paho leabes/Anthracnose/20211011_134647 (Custom).jpg,Anthracnose,0,84
+dataset/paho leabes/Anthracnose/20211011_134725 (Custom).jpg,Anthracnose,0,94
+dataset/paho leabes/Anthracnose/20211011_134729 (Custom).jpg,Anthracnose,0,95
+dataset/paho leabes/Anthracnose/20211011_165845 (Custom).jpg,Anthracnose,0,109
+dataset/paho leabes/Anthracnose/20211011_165847 (Custom).jpg,Anthracnose,0,110
+dataset/paho leabes/Anthracnose/20211011_170702 (Custom).jpg,Anthracnose,0,122
+dataset/paho leabes/Anthracnose/20211011_170703 (Custom).jpg,Anthracnose,0,122
+dataset/paho leabes/Anthracnose/20211011_170704 (Custom).jpg,Anthracnose,0,122
+dataset/paho leabes/Anthracnose/20211011_170720 (Custom).jpg,Anthracnose,0,128
+dataset/paho leabes/Anthracnose/20211011_171159 - Copy - Copy - Copy (Custom).jpg,Anthracnose,0,141
+dataset/paho leabes/Anthracnose/IMG_20211011_133632 (Custom).jpg,Anthracnose,0,146
+dataset/paho leabes/Anthracnose/IMG_20211011_134654 (Custom).jpg,Anthracnose,0,149
+dataset/paho leabes/Anthracnose/IMG_20211011_140429 (Custom).jpg,Anthracnose,0,170
+dataset/paho leabes/Anthracnose/IMG_20211011_140440 (Custom).jpg,Anthracnose,0,173
+dataset/paho leabes/Anthracnose/IMG_20211011_140510 (Custom).jpg,Anthracnose,0,177
+dataset/paho leabes/Anthracnose/IMG_20211011_140551 (Custom).jpg,Anthracnose,0,184
+dataset/paho leabes/Anthracnose/IMG_20211011_140600 (Custom).jpg,Anthracnose,0,186
+dataset/paho leabes/Anthracnose/IMG_20211011_140606 (Custom).jpg,Anthracnose,0,187
+dataset/paho leabes/Anthracnose/IMG_20211011_140624 (Custom).jpg,Anthracnose,0,191
+dataset/paho leabes/Anthracnose/IMG_20211011_140624 - Copy (Custom).jpg,Anthracnose,0,191
+dataset/paho leabes/Anthracnose/IMG_20211011_140639 (Custom).jpg,Anthracnose,0,193
+dataset/paho leabes/Anthracnose/IMG_20211011_152941 (Custom).jpg,Anthracnose,0,202
+dataset/paho leabes/Anthracnose/IMG_20211011_153126 (Custom).jpg,Anthracnose,0,221
+dataset/paho leabes/Anthracnose/IMG_20211011_153243 (Custom).jpg,Anthracnose,0,234
+dataset/paho leabes/Anthracnose/IMG_20211011_153304 (Custom).jpg,Anthracnose,0,239
+dataset/paho leabes/Anthracnose/IMG_20211011_153348 (Custom).jpg,Anthracnose,0,249
+dataset/paho leabes/Anthracnose/IMG_20211011_153404 (Custom).jpg,Anthracnose,0,253
+dataset/paho leabes/Anthracnose/IMG_20211011_153423 (Custom).jpg,Anthracnose,0,258
+dataset/paho leabes/Anthracnose/IMG_20211011_153606 (Custom).jpg,Anthracnose,0,269
+dataset/paho leabes/Anthracnose/IMG_20211011_160531 (Custom).jpg,Anthracnose,0,275
+dataset/paho leabes/Anthracnose/IMG_20211011_161316 (Custom).jpg,Anthracnose,0,280
+dataset/paho leabes/Anthracnose/IMG_20211011_161345 (Custom).jpg,Anthracnose,0,288
+dataset/paho leabes/Anthracnose/IMG_20211011_161926 (Custom).jpg,Anthracnose,0,309
+dataset/paho leabes/Anthracnose/IMG_20211011_161934 (Custom).jpg,Anthracnose,0,311
+dataset/paho leabes/Anthracnose/IMG_20211011_162016 (Custom).jpg,Anthracnose,0,315
+dataset/paho leabes/Anthracnose/IMG_20211011_162021 (Custom).jpg,Anthracnose,0,317
+dataset/paho leabes/Anthracnose/IMG_20211011_162027 (Custom).jpg,Anthracnose,0,318
+dataset/paho leabes/Anthracnose/IMG_20211011_162029 (Custom).jpg,Anthracnose,0,318
+dataset/paho leabes/Anthracnose/IMG_20211011_162031 (Custom).jpg,Anthracnose,0,318
+dataset/paho leabes/Anthracnose/IMG_20211011_162046 (Custom).jpg,Anthracnose,0,321
+dataset/paho leabes/Anthracnose/IMG_20211011_162607 (Custom).jpg,Anthracnose,0,332
+dataset/paho leabes/Anthracnose/IMG_20211011_162614 (Custom).jpg,Anthracnose,0,334
+dataset/paho leabes/Anthracnose/IMG_20211011_162622 (Custom).jpg,Anthracnose,0,337
+dataset/paho leabes/Anthracnose/IMG_20211011_162626 (Custom).jpg,Anthracnose,0,338
+dataset/paho leabes/Anthracnose/IMG_20211011_162650 (Custom).jpg,Anthracnose,0,339
+dataset/paho leabes/Anthracnose/IMG_20211011_162833 (Custom).jpg,Anthracnose,0,353
+dataset/paho leabes/Anthracnose/IMG_20211011_164049 (Custom).jpg,Anthracnose,0,357
+dataset/paho leabes/Anthracnose/IMG_20211011_164123 (Custom).jpg,Anthracnose,0,362
+dataset/paho leabes/Anthracnose/IMG_20211011_164125 (Custom).jpg,Anthracnose,0,362
+dataset/paho leabes/Anthracnose/IMG_20211011_164127 (Custom).jpg,Anthracnose,0,363
+dataset/paho leabes/Anthracnose/IMG_20211011_164132 (Custom).jpg,Anthracnose,0,364
+dataset/paho leabes/Anthracnose/IMG_20211011_164136 (Custom).jpg,Anthracnose,0,364
+dataset/paho leabes/Anthracnose/IMG_20211011_164341 (Custom).jpg,Anthracnose,0,368
+dataset/paho leabes/Anthracnose/IMG_20211011_164346 (Custom).jpg,Anthracnose,0,369
+dataset/paho leabes/Anthracnose/IMG_20211011_164422 (Custom).jpg,Anthracnose,0,378
+dataset/paho leabes/Anthracnose/IMG_20211011_164424 (Custom).jpg,Anthracnose,0,379
+dataset/paho leabes/Anthracnose/IMG_20211011_164646 (Custom).jpg,Anthracnose,0,383
+dataset/paho leabes/Anthracnose/IMG_20211011_164653 (Custom).jpg,Anthracnose,0,383
+dataset/paho leabes/Anthracnose/IMG_20211011_164657 (Custom).jpg,Anthracnose,0,385
+dataset/paho leabes/Anthracnose/IMG_20211011_164852 (Custom).jpg,Anthracnose,0,390
+dataset/paho leabes/Anthracnose/IMG_20211011_165123 (Custom).jpg,Anthracnose,0,399
+dataset/paho leabes/Anthracnose/IMG_20211011_165125 (Custom).jpg,Anthracnose,0,399
+dataset/paho leabes/Anthracnose/IMG_20211011_165134 (Custom).jpg,Anthracnose,0,402
+dataset/paho leabes/Anthracnose/IMG_20211011_165144 (Custom).jpg,Anthracnose,0,405
+dataset/paho leabes/Anthracnose/IMG_20211011_165838 (Custom).jpg,Anthracnose,0,407
+dataset/paho leabes/Anthracnose/IMG_20211011_165848 (Custom).jpg,Anthracnose,0,410
+dataset/paho leabes/Anthracnose/IMG_20211011_165907 (Custom).jpg,Anthracnose,0,415
+dataset/paho leabes/Bacterial Canker/IMG_20211106_120823 (Custom).jpg,Bacterial Canker,1,430
+dataset/paho leabes/Bacterial Canker/IMG_20211106_120916 (Custom).jpg,Bacterial Canker,1,436
+dataset/paho leabes/Bacterial Canker/IMG_20211106_121019 (Custom).jpg,Bacterial Canker,1,444
+dataset/paho leabes/Bacterial Canker/IMG_20211106_121053 (Custom).jpg,Bacterial Canker,1,445
+dataset/paho leabes/Bacterial Canker/IMG_20211106_121111 (Custom).jpg,Bacterial Canker,1,450
+dataset/paho leabes/Bacterial Canker/IMG_20211106_121144 (Custom).jpg,Bacterial Canker,1,445
+dataset/paho leabes/Bacterial Canker/IMG_20211106_121149 (Custom).jpg,Bacterial Canker,1,445
+dataset/paho leabes/Bacterial Canker/IMG_20211106_121153 (Custom).jpg,Bacterial Canker,1,445
+dataset/paho leabes/Bacterial Canker/IMG_20211106_121216 (Custom).jpg,Bacterial Canker,1,445
+dataset/paho leabes/Bacterial Canker/IMG_20211106_121322 (Custom).jpg,Bacterial Canker,1,445
+dataset/paho leabes/Bacterial Canker/IMG_20211106_121327 (Custom).jpg,Bacterial Canker,1,462
+dataset/paho leabes/Bacterial Canker/IMG_20211106_134633 (Custom).jpg,Bacterial Canker,1,485
+dataset/paho leabes/Bacterial Canker/IMG_20211106_134653 (Custom).jpg,Bacterial Canker,1,488
+dataset/paho leabes/Bacterial Canker/IMG_20211106_134707 (Custom).jpg,Bacterial Canker,1,492
+dataset/paho leabes/Bacterial Canker/IMG_20211106_134725 (Custom).jpg,Bacterial Canker,1,497
+dataset/paho leabes/Bacterial Canker/IMG_20211106_134742 (Custom).jpg,Bacterial Canker,1,488
+dataset/paho leabes/Bacterial Canker/IMG_20211106_134855 (Custom).jpg,Bacterial Canker,1,507
+dataset/paho leabes/Bacterial Canker/IMG_20211106_134859 (Custom).jpg,Bacterial Canker,1,507
+dataset/paho leabes/Bacterial Canker/IMG_20211106_134903 (Custom).jpg,Bacterial Canker,1,508
+dataset/paho leabes/Bacterial Canker/IMG_20211106_134927 (Custom).jpg,Bacterial Canker,1,510
+dataset/paho leabes/Bacterial Canker/IMG_20211106_134938 (Custom).jpg,Bacterial Canker,1,512
+dataset/paho leabes/Bacterial Canker/IMG_20211106_135148 (Custom).jpg,Bacterial Canker,1,528
+dataset/paho leabes/Bacterial Canker/IMG_20211106_135207 (Custom).jpg,Bacterial Canker,1,532
+dataset/paho leabes/Bacterial Canker/IMG_20211106_135211 (Custom).jpg,Bacterial Canker,1,532
+dataset/paho leabes/Bacterial Canker/IMG_20211106_135215 (Custom).jpg,Bacterial Canker,1,532
+dataset/paho leabes/Bacterial Canker/IMG_20211106_135234 (Custom).jpg,Bacterial Canker,1,535
+dataset/paho leabes/Bacterial Canker/IMG_20211106_135245 (Custom).jpg,Bacterial Canker,1,535
+dataset/paho leabes/Bacterial Canker/IMG_20211106_135248 (Custom).jpg,Bacterial Canker,1,535
+dataset/paho leabes/Bacterial Canker/IMG_20211106_135454 (Custom).jpg,Bacterial Canker,1,553
+dataset/paho leabes/Bacterial Canker/IMG_20211106_135518 (Custom).jpg,Bacterial Canker,1,558
+dataset/paho leabes/Bacterial Canker/IMG_20211106_135521 (Custom).jpg,Bacterial Canker,1,558
+dataset/paho leabes/Bacterial Canker/IMG_20211106_135538 (Custom).jpg,Bacterial Canker,1,561
+dataset/paho leabes/Bacterial Canker/IMG_20211106_135725 (Custom).jpg,Bacterial Canker,1,575
+dataset/paho leabes/Bacterial Canker/IMG_20211106_135747 (Custom).jpg,Bacterial Canker,1,580
+dataset/paho leabes/Bacterial Canker/IMG_20211106_135845 (Custom).jpg,Bacterial Canker,1,587
+dataset/paho leabes/Bacterial Canker/IMG_20211106_135847 (Custom).jpg,Bacterial Canker,1,588
+dataset/paho leabes/Bacterial Canker/IMG_20211106_135853 (Custom).jpg,Bacterial Canker,1,589
+dataset/paho leabes/Bacterial Canker/IMG_20211106_140029 (Custom).jpg,Bacterial Canker,1,605
+dataset/paho leabes/Bacterial Canker/IMG_20211106_140242 (Custom).jpg,Bacterial Canker,1,612
+dataset/paho leabes/Bacterial Canker/IMG_20211106_140846 (Custom).jpg,Bacterial Canker,1,647
+dataset/paho leabes/Bacterial Canker/IMG_20211106_140949 (Custom).jpg,Bacterial Canker,1,654
+dataset/paho leabes/Bacterial Canker/IMG_20211106_141059 (Custom).jpg,Bacterial Canker,1,658
+dataset/paho leabes/Bacterial Canker/IMG_20211106_141126 (Custom).jpg,Bacterial Canker,1,664
+dataset/paho leabes/Bacterial Canker/IMG_20211106_141145 (Custom).jpg,Bacterial Canker,1,667
+dataset/paho leabes/Bacterial Canker/IMG_20211106_141154 (Custom).jpg,Bacterial Canker,1,669
+dataset/paho leabes/Bacterial Canker/IMG_20211106_141235 (Custom).jpg,Bacterial Canker,1,672
+dataset/paho leabes/Bacterial Canker/IMG_20211106_141335 (Custom).jpg,Bacterial Canker,1,686
+dataset/paho leabes/Bacterial Canker/IMG_20211106_141521 (Custom).jpg,Bacterial Canker,1,687
+dataset/paho leabes/Bacterial Canker/IMG_20211106_141854 (Custom).jpg,Bacterial Canker,1,706
+dataset/paho leabes/Bacterial Canker/IMG_20211106_141856 (Custom).jpg,Bacterial Canker,1,707
+dataset/paho leabes/Bacterial Canker/IMG_20211106_141919 (Custom).jpg,Bacterial Canker,1,711
+dataset/paho leabes/Bacterial Canker/IMG_20211106_141929 (Custom).jpg,Bacterial Canker,1,714
+dataset/paho leabes/Bacterial Canker/IMG_20211106_141934 (Custom).jpg,Bacterial Canker,1,715
+dataset/paho leabes/Bacterial Canker/IMG_20211106_142014 (Custom).jpg,Bacterial Canker,1,719
+dataset/paho leabes/Bacterial Canker/IMG_20211106_142018 (Custom).jpg,Bacterial Canker,1,719
+dataset/paho leabes/Bacterial Canker/IMG_20211106_142050 (Custom).jpg,Bacterial Canker,1,721
+dataset/paho leabes/Bacterial Canker/IMG_20211106_142540 (Custom).jpg,Bacterial Canker,1,726
+dataset/paho leabes/Bacterial Canker/IMG_20211106_142621 (Custom).jpg,Bacterial Canker,1,735
+dataset/paho leabes/Bacterial Canker/IMG_20211106_142638 (Custom).jpg,Bacterial Canker,1,737
+dataset/paho leabes/Bacterial Canker/IMG_20211106_142703 (Custom).jpg,Bacterial Canker,1,740
+dataset/paho leabes/Bacterial Canker/IMG_20211106_142756 (Custom).jpg,Bacterial Canker,1,746
+dataset/paho leabes/Bacterial Canker/IMG_20211106_142811 (Custom).jpg,Bacterial Canker,1,753
+dataset/paho leabes/Bacterial Canker/IMG_20211106_142814 (Custom).jpg,Bacterial Canker,1,754
+dataset/paho leabes/Bacterial Canker/IMG_20211106_142818 (Custom).jpg,Bacterial Canker,1,756
+dataset/paho leabes/Bacterial Canker/IMG_20211106_142827 (Custom).jpg,Bacterial Canker,1,759
+dataset/paho leabes/Bacterial Canker/IMG_20211106_142828 (Custom).jpg,Bacterial Canker,1,760
+dataset/paho leabes/Bacterial Canker/IMG_20211106_142856 (Custom).jpg,Bacterial Canker,1,765
+dataset/paho leabes/Bacterial Canker/IMG_20211106_142912 (Custom).jpg,Bacterial Canker,1,767
+dataset/paho leabes/Bacterial Canker/IMG_20211106_142914 (Custom).jpg,Bacterial Canker,1,767
+dataset/paho leabes/Bacterial Canker/IMG_20211106_142952 (Custom).jpg,Bacterial Canker,1,780
+dataset/paho leabes/Bacterial Canker/IMG_20211106_142954 (Custom).jpg,Bacterial Canker,1,780
+dataset/paho leabes/Bacterial Canker/IMG_20211106_143050 (Custom).jpg,Bacterial Canker,1,789
+dataset/paho leabes/Bacterial Canker/IMG_20211106_143238 (Custom).jpg,Bacterial Canker,1,804
+dataset/paho leabes/Bacterial Canker/IMG_20211106_143240 (Custom).jpg,Bacterial Canker,1,804
+dataset/paho leabes/Bacterial Canker/IMG_20211106_143404 (Custom).jpg,Bacterial Canker,1,821
+dataset/paho leabes/Cutting Weevil/20211011_131101 (Custom) (Custom).jpg,Cutting Weevil,2,825
+dataset/paho leabes/Cutting Weevil/20211011_131101 (Custom).jpg,Cutting Weevil,2,825
+dataset/paho leabes/Cutting Weevil/20211011_131104 (Custom) (Custom).jpg,Cutting Weevil,2,826
+dataset/paho leabes/Cutting Weevil/20211011_131104 (Custom).jpg,Cutting Weevil,2,826
+dataset/paho leabes/Cutting Weevil/20211011_160915 (Custom) (Custom).jpg,Cutting Weevil,2,840
+dataset/paho leabes/Cutting Weevil/20211011_160915 (Custom).jpg,Cutting Weevil,2,840
+dataset/paho leabes/Cutting Weevil/20211011_161145 (Custom) (Custom).jpg,Cutting Weevil,2,848
+dataset/paho leabes/Cutting Weevil/20211011_161145 (Custom).jpg,Cutting Weevil,2,848
+dataset/paho leabes/Cutting Weevil/20211011_161145(0) (Custom) (Custom).jpg,Cutting Weevil,2,848
+dataset/paho leabes/Cutting Weevil/20211011_161145(0) (Custom).jpg,Cutting Weevil,2,848
+dataset/paho leabes/Cutting Weevil/20211011_161345 (Custom) (Custom).jpg,Cutting Weevil,2,864
+dataset/paho leabes/Cutting Weevil/20211011_161345 (Custom).jpg,Cutting Weevil,2,864
+dataset/paho leabes/Cutting Weevil/20211011_161346 (Custom) (Custom).jpg,Cutting Weevil,2,864
+dataset/paho leabes/Cutting Weevil/20211011_161346 (Custom).jpg,Cutting Weevil,2,864
+dataset/paho leabes/Cutting Weevil/20211011_161424 (Custom) (Custom).jpg,Cutting Weevil,2,869
+dataset/paho leabes/Cutting Weevil/20211011_161424 (Custom).jpg,Cutting Weevil,2,869
+dataset/paho leabes/Cutting Weevil/20211011_161424(0) (Custom) (Custom).jpg,Cutting Weevil,2,869
+dataset/paho leabes/Cutting Weevil/20211011_161424(0) (Custom).jpg,Cutting Weevil,2,869
+dataset/paho leabes/Cutting Weevil/20211011_161453 (Custom) (Custom).jpg,Cutting Weevil,2,873
+dataset/paho leabes/Cutting Weevil/20211011_161453 (Custom).jpg,Cutting Weevil,2,873
+dataset/paho leabes/Cutting Weevil/20211011_161505 (Custom) (Custom).jpg,Cutting Weevil,2,876
+dataset/paho leabes/Cutting Weevil/20211011_161505 (Custom).jpg,Cutting Weevil,2,876
+dataset/paho leabes/Cutting Weevil/20211011_161506 (Custom) (Custom).jpg,Cutting Weevil,2,876
+dataset/paho leabes/Cutting Weevil/20211011_161506 (Custom).jpg,Cutting Weevil,2,876
+dataset/paho leabes/Cutting Weevil/20211011_161532 (Custom) (Custom).jpg,Cutting Weevil,2,879
+dataset/paho leabes/Cutting Weevil/20211011_161532 (Custom).jpg,Cutting Weevil,2,879
+dataset/paho leabes/Cutting Weevil/20211011_161624 (Custom) (Custom).jpg,Cutting Weevil,2,888
+dataset/paho leabes/Cutting Weevil/20211011_161624 (Custom).jpg,Cutting Weevil,2,888
+dataset/paho leabes/Cutting Weevil/20211011_161833 (Custom) (Custom).jpg,Cutting Weevil,2,904
+dataset/paho leabes/Cutting Weevil/20211011_161833 (Custom).jpg,Cutting Weevil,2,904
+dataset/paho leabes/Cutting Weevil/20211011_161855 (Custom) (Custom).jpg,Cutting Weevil,2,906
+dataset/paho leabes/Cutting Weevil/20211011_161855 (Custom).jpg,Cutting Weevil,2,906
+dataset/paho leabes/Cutting Weevil/20211011_161904 (Custom) (Custom).jpg,Cutting Weevil,2,908
+dataset/paho leabes/Cutting Weevil/20211011_161904 (Custom).jpg,Cutting Weevil,2,908
+dataset/paho leabes/Cutting Weevil/20211011_162048 (Custom) (Custom).jpg,Cutting Weevil,2,929
+dataset/paho leabes/Cutting Weevil/20211011_162048 (Custom).jpg,Cutting Weevil,2,929
+dataset/paho leabes/Cutting Weevil/20211011_162133 (Custom) (Custom).jpg,Cutting Weevil,2,945
+dataset/paho leabes/Cutting Weevil/20211011_162133 (Custom).jpg,Cutting Weevil,2,945
+dataset/paho leabes/Cutting Weevil/20211011_162155 (Custom) (Custom).jpg,Cutting Weevil,2,949
+dataset/paho leabes/Cutting Weevil/20211011_162155 (Custom).jpg,Cutting Weevil,2,949
+dataset/paho leabes/Cutting Weevil/20211011_162158 (Custom) (Custom).jpg,Cutting Weevil,2,950
+dataset/paho leabes/Cutting Weevil/20211011_162158 (Custom).jpg,Cutting Weevil,2,950
+dataset/paho leabes/Cutting Weevil/20211011_162216 (Custom) (Custom).jpg,Cutting Weevil,2,954
+dataset/paho leabes/Cutting Weevil/20211011_162216 (Custom).jpg,Cutting Weevil,2,954
+dataset/paho leabes/Cutting Weevil/20211011_162410 (Custom) (Custom).jpg,Cutting Weevil,2,963
+dataset/paho leabes/Cutting Weevil/20211011_162410 (Custom).jpg,Cutting Weevil,2,963
+dataset/paho leabes/Cutting Weevil/20211011_162428 (Custom) (Custom).jpg,Cutting Weevil,2,971
+dataset/paho leabes/Cutting Weevil/20211011_162428 (Custom).jpg,Cutting Weevil,2,971
+dataset/paho leabes/Cutting Weevil/20211011_162428(0) (Custom) (Custom).jpg,Cutting Weevil,2,971
+dataset/paho leabes/Cutting Weevil/20211011_162428(0) (Custom).jpg,Cutting Weevil,2,971
+dataset/paho leabes/Cutting Weevil/20211011_162433 (Custom) (Custom).jpg,Cutting Weevil,2,971
+dataset/paho leabes/Cutting Weevil/20211011_162433 (Custom).jpg,Cutting Weevil,2,971
+dataset/paho leabes/Cutting Weevil/20211011_162433(0) (Custom) (Custom).jpg,Cutting Weevil,2,971
+dataset/paho leabes/Cutting Weevil/20211011_162433(0) (Custom).jpg,Cutting Weevil,2,971
+dataset/paho leabes/Cutting Weevil/20211011_162500 (Custom) (Custom).jpg,Cutting Weevil,2,981
+dataset/paho leabes/Cutting Weevil/20211011_162500 (Custom).jpg,Cutting Weevil,2,981
+dataset/paho leabes/Cutting Weevil/20211011_162502 (Custom) (Custom).jpg,Cutting Weevil,2,983
+dataset/paho leabes/Cutting Weevil/20211011_162502 (Custom).jpg,Cutting Weevil,2,983
+dataset/paho leabes/Cutting Weevil/20211011_162517 (Custom) (Custom).jpg,Cutting Weevil,2,987
+dataset/paho leabes/Cutting Weevil/20211011_162517 (Custom).jpg,Cutting Weevil,2,987
+dataset/paho leabes/Cutting Weevil/20211011_162523 (Custom) (Custom).jpg,Cutting Weevil,2,991
+dataset/paho leabes/Cutting Weevil/20211011_162523 (Custom).jpg,Cutting Weevil,2,991
+dataset/paho leabes/Cutting Weevil/20211011_162523(0) (Custom) (Custom).jpg,Cutting Weevil,2,991
+dataset/paho leabes/Cutting Weevil/20211011_162523(0) (Custom).jpg,Cutting Weevil,2,991
+dataset/paho leabes/Cutting Weevil/20211011_162524 (Custom) (Custom).jpg,Cutting Weevil,2,992
+dataset/paho leabes/Cutting Weevil/20211011_162524 (Custom).jpg,Cutting Weevil,2,992
+dataset/paho leabes/Cutting Weevil/20211011_162625 (Custom) (Custom).jpg,Cutting Weevil,2,1004
+dataset/paho leabes/Cutting Weevil/20211011_162625 (Custom).jpg,Cutting Weevil,2,1004
+dataset/paho leabes/Cutting Weevil/20211011_162625(0) (Custom) (Custom).jpg,Cutting Weevil,2,1004
+dataset/paho leabes/Cutting Weevil/20211011_162625(0) (Custom).jpg,Cutting Weevil,2,1004
+dataset/paho leabes/Cutting Weevil/20211011_170157 (Custom) (Custom).jpg,Cutting Weevil,2,1008
+dataset/paho leabes/Cutting Weevil/20211011_170157 (Custom).jpg,Cutting Weevil,2,1008
+dataset/paho leabes/Cutting Weevil/20211011_170538 (Custom) (Custom).jpg,Cutting Weevil,2,1012
+dataset/paho leabes/Cutting Weevil/20211011_170538 (Custom).jpg,Cutting Weevil,2,1012
+dataset/paho leabes/Cutting Weevil/IMG_20211011_140211 (Custom) (Custom).jpg,Cutting Weevil,2,1015
+dataset/paho leabes/Cutting Weevil/IMG_20211011_140211 (Custom).jpg,Cutting Weevil,2,1015
+dataset/paho leabes/Die Back/20211129_160432 (Custom).jpg,Die Back,3,1019
+dataset/paho leabes/Die Back/20211129_160528 (Custom).jpg,Die Back,3,1027
+dataset/paho leabes/Die Back/20211129_160532 (Custom).jpg,Die Back,3,1028
+dataset/paho leabes/Die Back/20211129_160801 (Custom).jpg,Die Back,3,1056
+dataset/paho leabes/Die Back/20211129_160856 (Custom).jpg,Die Back,3,1068
+dataset/paho leabes/Die Back/20211129_160859 (Custom).jpg,Die Back,3,1069
+dataset/paho leabes/Die Back/20211129_160905 (Custom).jpg,Die Back,3,1069
+dataset/paho leabes/Die Back/20211129_160913 (Custom).jpg,Die Back,3,1069
+dataset/paho leabes/Die Back/20211129_160920 (Custom).jpg,Die Back,3,1073
+dataset/paho leabes/Die Back/20211129_161029 (Custom).jpg,Die Back,3,1086
+dataset/paho leabes/Die Back/20211129_161505 (Custom).jpg,Die Back,3,1097
+dataset/paho leabes/Die Back/20211129_161512 (Custom).jpg,Die Back,3,1100
+dataset/paho leabes/Die Back/20211129_161520 (Custom).jpg,Die Back,3,1102
+dataset/paho leabes/Die Back/20211129_161544 (Custom).jpg,Die Back,3,1112
+dataset/paho leabes/Die Back/20211129_161616 (Custom)(1).jpg,Die Back,3,1117
+dataset/paho leabes/Die Back/20211129_161616 (Custom).jpg,Die Back,3,1117
+dataset/paho leabes/Die Back/20211129_161654 (Custom).jpg,Die Back,3,1124
+dataset/paho leabes/Die Back/20211129_161802 (Custom).jpg,Die Back,3,1138
+dataset/paho leabes/Die Back/20211129_161830 (Custom).jpg,Die Back,3,1143
+dataset/paho leabes/Die Back/20211129_161849 (Custom).jpg,Die Back,3,1149
+dataset/paho leabes/Die Back/20211129_161856 (Custom).jpg,Die Back,3,1150
+dataset/paho leabes/Die Back/20211129_162011 (Custom).jpg,Die Back,3,1158
+dataset/paho leabes/Die Back/20211129_162013 (Custom).jpg,Die Back,3,1159
+dataset/paho leabes/Die Back/20211129_162029 (Custom).jpg,Die Back,3,1162
+dataset/paho leabes/Die Back/20211129_162034 (Custom).jpg,Die Back,3,1158
+dataset/paho leabes/Die Back/20211129_162102 (Custom).jpg,Die Back,3,1167
+dataset/paho leabes/Die Back/20211129_162117 (Custom).jpg,Die Back,3,1170
+dataset/paho leabes/Die Back/20211129_162136 (Custom).jpg,Die Back,3,1173
+dataset/paho leabes/Die Back/20211129_162216 (Custom).jpg,Die Back,3,1180
+dataset/paho leabes/Die Back/20211129_162241 (Custom).jpg,Die Back,3,1185
+dataset/paho leabes/Die Back/20211129_162258 (Custom).jpg,Die Back,3,1188
+dataset/paho leabes/Die Back/20211129_162341 (Custom).jpg,Die Back,3,1197
+dataset/paho leabes/Die Back/20211129_162345 (Custom).jpg,Die Back,3,1198
+dataset/paho leabes/Die Back/20211129_162355 (Custom).jpg,Die Back,3,1200
+dataset/paho leabes/Die Back/20211129_162358 (Custom).jpg,Die Back,3,1201
+dataset/paho leabes/Die Back/20211129_162441 (Custom).jpg,Die Back,3,1206
+dataset/paho leabes/Die Back/20211129_162446 (Custom).jpg,Die Back,3,1207
+dataset/paho leabes/Die Back/20211129_162452 (Custom).jpg,Die Back,3,1208
+dataset/paho leabes/Die Back/20211129_162625 (Custom).jpg,Die Back,3,1225
+dataset/paho leabes/Die Back/20211129_162718 (Custom).jpg,Die Back,3,1234
+dataset/paho leabes/Die Back/20211129_163050 (Custom).jpg,Die Back,3,1265
+dataset/paho leabes/Die Back/20211129_163716 (Custom).jpg,Die Back,3,1277
+dataset/paho leabes/Die Back/20211129_163809 (Custom).jpg,Die Back,3,1290
+dataset/paho leabes/Die Back/20211129_163815 (Custom).jpg,Die Back,3,1291
+dataset/paho leabes/Die Back/20211129_163830 (Custom).jpg,Die Back,3,1295
+dataset/paho leabes/Die Back/20211129_163844 (Custom).jpg,Die Back,3,1297
+dataset/paho leabes/Die Back/20211129_163848 (Custom).jpg,Die Back,3,1299
+dataset/paho leabes/Die Back/20211129_163930 (Custom).jpg,Die Back,3,1306
+dataset/paho leabes/Die Back/20211129_163940 (Custom).jpg,Die Back,3,1309
+dataset/paho leabes/Die Back/20211129_163945 (Custom).jpg,Die Back,3,1306
+dataset/paho leabes/Die Back/20211129_164028 (Custom).jpg,Die Back,3,1316
+dataset/paho leabes/Die Back/20211129_164041 (Custom).jpg,Die Back,3,1320
+dataset/paho leabes/Die Back/20211129_164051 (Custom).jpg,Die Back,3,1323
+dataset/paho leabes/Die Back/20211129_164057 (Custom).jpg,Die Back,3,1323
+dataset/paho leabes/Die Back/20211129_164100 (Custom).jpg,Die Back,3,1325
+dataset/paho leabes/Die Back/20211129_164150 (Custom).jpg,Die Back,3,1335
+dataset/paho leabes/Die Back/20211129_164254 (Custom).jpg,Die Back,3,1338
+dataset/paho leabes/Die Back/20211129_164337 (Custom).jpg,Die Back,3,1347
+dataset/paho leabes/Die Back/20211129_164420 (Custom).jpg,Die Back,3,1355
+dataset/paho leabes/Die Back/20211129_164530 (Custom).jpg,Die Back,3,1369
+dataset/paho leabes/Die Back/IMG_20211027_182209 (Custom).jpg,Die Back,3,1374
+dataset/paho leabes/Die Back/IMG_20211027_183316 (Custom).jpg,Die Back,3,1378
+dataset/paho leabes/Die Back/IMG_20211027_183432 (Custom).jpg,Die Back,3,1380
+dataset/paho leabes/Die Back/IMG_20211027_193735 (Custom).jpg,Die Back,3,1409
+dataset/paho leabes/Die Back/IMG_20211027_194802 (Custom).jpg,Die Back,3,1420
+dataset/paho leabes/Die Back/IMG_20211027_194824 (Custom).jpg,Die Back,3,1424
+dataset/paho leabes/Die Back/IMG_20211027_194844 (Custom).jpg,Die Back,3,1425
+dataset/paho leabes/Die Back/IMG_20211028_002138 (Custom).jpg,Die Back,3,1440
+dataset/paho leabes/Die Back/IMG_20211028_002316 (Custom).jpg,Die Back,3,1441
+dataset/paho leabes/Die Back/IMG_20211028_002755 (Custom).jpg,Die Back,3,1447
+dataset/paho leabes/Die Back/IMG_20211028_002906 (Custom).jpg,Die Back,3,1456
+dataset/paho leabes/Die Back/IMG_20211028_003109 (Custom).jpg,Die Back,3,1459
+dataset/paho leabes/Die Back/IMG_20211028_003454 (Custom).jpg,Die Back,3,1468
+dataset/paho leabes/Die Back/IMG_20211028_003650 (Custom).jpg,Die Back,3,1473
+dataset/paho leabes/Die Back/IMG_20211028_003656 (Custom).jpg,Die Back,3,1474
+dataset/paho leabes/Gall Midge/IMG_20211106_161221 (Custom).jpg,Gall Midge,4,1496
+dataset/paho leabes/Gall Midge/IMG_20211106_161226 (Custom).jpg,Gall Midge,4,1497
+dataset/paho leabes/Gall Midge/IMG_20211106_161408 (Custom).jpg,Gall Midge,4,1507
+dataset/paho leabes/Gall Midge/IMG_20211106_161418 (Custom).jpg,Gall Midge,4,1511
+dataset/paho leabes/Gall Midge/IMG_20211106_161426 (Custom).jpg,Gall Midge,4,1512
+dataset/paho leabes/Gall Midge/IMG_20211106_161458 (Custom).jpg,Gall Midge,4,1519
+dataset/paho leabes/Gall Midge/IMG_20211106_161527 (Custom).jpg,Gall Midge,4,1522
+dataset/paho leabes/Gall Midge/IMG_20211106_161529 (Custom).jpg,Gall Midge,4,1523
+dataset/paho leabes/Gall Midge/IMG_20211106_161625 (Custom).jpg,Gall Midge,4,1532
+dataset/paho leabes/Gall Midge/IMG_20211106_162044 (Custom).jpg,Gall Midge,4,1548
+dataset/paho leabes/Gall Midge/IMG_20211106_162112 (Custom).jpg,Gall Midge,4,1552
+dataset/paho leabes/Gall Midge/IMG_20211106_162131 (Custom).jpg,Gall Midge,4,1554
+dataset/paho leabes/Gall Midge/IMG_20211106_162135 (Custom).jpg,Gall Midge,4,1555
+dataset/paho leabes/Gall Midge/IMG_20211106_162140 (Custom).jpg,Gall Midge,4,1556
+dataset/paho leabes/Gall Midge/IMG_20211106_162227 (Custom).jpg,Gall Midge,4,1567
+dataset/paho leabes/Gall Midge/IMG_20211106_162229 (Custom).jpg,Gall Midge,4,1567
+dataset/paho leabes/Gall Midge/IMG_20211106_162245 (Custom).jpg,Gall Midge,4,1571
+dataset/paho leabes/Gall Midge/IMG_20211106_162407 (Custom).jpg,Gall Midge,4,1575
+dataset/paho leabes/Gall Midge/IMG_20211106_162512 (Custom).jpg,Gall Midge,4,1585
+dataset/paho leabes/Gall Midge/IMG_20211106_162516 (Custom).jpg,Gall Midge,4,1586
+dataset/paho leabes/Gall Midge/IMG_20211106_162534 (Custom).jpg,Gall Midge,4,1589
+dataset/paho leabes/Gall Midge/IMG_20211106_162537 (Custom).jpg,Gall Midge,4,1589
+dataset/paho leabes/Gall Midge/IMG_20211106_162634 (Custom).jpg,Gall Midge,4,1593
+dataset/paho leabes/Gall Midge/IMG_20211106_163007 (Custom).jpg,Gall Midge,4,1615
+dataset/paho leabes/Gall Midge/IMG_20211106_163010 (Custom).jpg,Gall Midge,4,1615
+dataset/paho leabes/Gall Midge/IMG_20211106_163012 (Custom).jpg,Gall Midge,4,1615
+dataset/paho leabes/Gall Midge/IMG_20211106_163015 (Custom).jpg,Gall Midge,4,1615
+dataset/paho leabes/Gall Midge/IMG_20211106_163026 (Custom).jpg,Gall Midge,4,1616
+dataset/paho leabes/Gall Midge/IMG_20211106_163104 (Custom).jpg,Gall Midge,4,1622
+dataset/paho leabes/Gall Midge/IMG_20211106_163122 (Custom).jpg,Gall Midge,4,1615
+dataset/paho leabes/Gall Midge/IMG_20211106_163123 (Custom).jpg,Gall Midge,4,1615
+dataset/paho leabes/Gall Midge/IMG_20211106_163126 (Custom).jpg,Gall Midge,4,1615
+dataset/paho leabes/Gall Midge/IMG_20211106_163128 (Custom).jpg,Gall Midge,4,1615
+dataset/paho leabes/Gall Midge/IMG_20211106_163132 (Custom).jpg,Gall Midge,4,1626
+dataset/paho leabes/Gall Midge/IMG_20211106_163134 (Custom).jpg,Gall Midge,4,1615
+dataset/paho leabes/Gall Midge/IMG_20211106_163201 (Custom).jpg,Gall Midge,4,1630
+dataset/paho leabes/Gall Midge/IMG_20211106_163236 (Custom).jpg,Gall Midge,4,1635
+dataset/paho leabes/Gall Midge/IMG_20211106_163309 (Custom).jpg,Gall Midge,4,1640
+dataset/paho leabes/Gall Midge/IMG_20211106_163311 (Custom).jpg,Gall Midge,4,1640
+dataset/paho leabes/Gall Midge/IMG_20211106_163321 (Custom).jpg,Gall Midge,4,1643
+dataset/paho leabes/Gall Midge/IMG_20211106_163322 (Custom).jpg,Gall Midge,4,1643
+dataset/paho leabes/Gall Midge/IMG_20211106_163638 (Custom).jpg,Gall Midge,4,1649
+dataset/paho leabes/Gall Midge/IMG_20211106_163640 (Custom).jpg,Gall Midge,4,1649
+dataset/paho leabes/Gall Midge/IMG_20211106_163713 (Custom).jpg,Gall Midge,4,1652
+dataset/paho leabes/Gall Midge/IMG_20211106_163720 (Custom).jpg,Gall Midge,4,1654
+dataset/paho leabes/Gall Midge/IMG_20211106_163723 (Custom).jpg,Gall Midge,4,1654
+dataset/paho leabes/Gall Midge/IMG_20211106_163726 (Custom).jpg,Gall Midge,4,1655
+dataset/paho leabes/Gall Midge/IMG_20211106_163810 (Custom).jpg,Gall Midge,4,1665
+dataset/paho leabes/Gall Midge/IMG_20211106_163812 (Custom).jpg,Gall Midge,4,1665
+dataset/paho leabes/Gall Midge/IMG_20211106_163834 (Custom).jpg,Gall Midge,4,1670
+dataset/paho leabes/Gall Midge/IMG_20211106_163837 (Custom).jpg,Gall Midge,4,1665
+dataset/paho leabes/Gall Midge/IMG_20211106_163908 (Custom).jpg,Gall Midge,4,1654
+dataset/paho leabes/Gall Midge/IMG_20211106_163910 (Custom).jpg,Gall Midge,4,1654
+dataset/paho leabes/Gall Midge/IMG_20211106_164015 (Custom).jpg,Gall Midge,4,1680
+dataset/paho leabes/Gall Midge/IMG_20211106_164027 (Custom).jpg,Gall Midge,4,1681
+dataset/paho leabes/Gall Midge/IMG_20211106_164030 (Custom).jpg,Gall Midge,4,1681
+dataset/paho leabes/Gall Midge/IMG_20211106_164032 (Custom).jpg,Gall Midge,4,1682
+dataset/paho leabes/Gall Midge/IMG_20211106_164032_1 (Custom).jpg,Gall Midge,4,1682
+dataset/paho leabes/Gall Midge/IMG_20211106_164126 (Custom).jpg,Gall Midge,4,1692
+dataset/paho leabes/Gall Midge/IMG_20211106_164133 (Custom).jpg,Gall Midge,4,1694
+dataset/paho leabes/Gall Midge/IMG_20211106_164230 (Custom).jpg,Gall Midge,4,1699
+dataset/paho leabes/Gall Midge/IMG_20211106_164608 (Custom).jpg,Gall Midge,4,1730
+dataset/paho leabes/Gall Midge/IMG_20211106_165343 (Custom).jpg,Gall Midge,4,1732
+dataset/paho leabes/Gall Midge/IMG_20211106_165541 (Custom).jpg,Gall Midge,4,1740
+dataset/paho leabes/Gall Midge/IMG_20211106_165546 (Custom).jpg,Gall Midge,4,1740
+dataset/paho leabes/Gall Midge/IMG_20211106_165656 (Custom).jpg,Gall Midge,4,1732
+dataset/paho leabes/Gall Midge/IMG_20211106_165701 (Custom).jpg,Gall Midge,4,1732
+dataset/paho leabes/Gall Midge/IMG_20211106_165854 (Custom).jpg,Gall Midge,4,1758
+dataset/paho leabes/Gall Midge/IMG_20211106_170138 (Custom).jpg,Gall Midge,4,1654
+dataset/paho leabes/Gall Midge/IMG_20211106_170156 (Custom).jpg,Gall Midge,4,1776
+dataset/paho leabes/Gall Midge/IMG_20211106_170158 (Custom).jpg,Gall Midge,4,1776
+dataset/paho leabes/Gall Midge/IMG_20211106_170159 (Custom).jpg,Gall Midge,4,1776
+dataset/paho leabes/Gall Midge/IMG_20211106_170200 (Custom).jpg,Gall Midge,4,1776
+dataset/paho leabes/Gall Midge/IMG_20211106_170244 (Custom).jpg,Gall Midge,4,1787
+dataset/paho leabes/Gall Midge/IMG_20211106_170304 (Custom).jpg,Gall Midge,4,1795
+dataset/paho leabes/Healthy/20211231_123243 (Custom).jpg,Healthy,5,1809
+dataset/paho leabes/Healthy/20211231_123647 (Custom).jpg,Healthy,5,1829
+dataset/paho leabes/Healthy/20211231_123657 (Custom).jpg,Healthy,5,1832
+dataset/paho leabes/Healthy/20211231_123701 (Custom).jpg,Healthy,5,1833
+dataset/paho leabes/Healthy/20211231_123758 (Custom).jpg,Healthy,5,1833
+dataset/paho leabes/Healthy/20211231_123801 (Custom).jpg,Healthy,5,1839
+dataset/paho leabes/Healthy/20211231_123951 (Custom).jpg,Healthy,5,1844
+dataset/paho leabes/Healthy/20211231_124122 (Custom).jpg,Healthy,5,1851
+dataset/paho leabes/Healthy/20211231_124240 (Custom).jpg,Healthy,5,1856
+dataset/paho leabes/Healthy/20211231_124515 (Custom).jpg,Healthy,5,1864
+dataset/paho leabes/Healthy/20211231_124845 (Custom).jpg,Healthy,5,1876
+dataset/paho leabes/Healthy/20211231_125015 (Custom).jpg,Healthy,5,1887
+dataset/paho leabes/Healthy/20211231_125059 (Custom).jpg,Healthy,5,1893
+dataset/paho leabes/Healthy/20211231_125103 (Custom).jpg,Healthy,5,1894
+dataset/paho leabes/Healthy/20211231_125456 (Custom).jpg,Healthy,5,1906
+dataset/paho leabes/Healthy/20211231_125605 (Custom).jpg,Healthy,5,1833
+dataset/paho leabes/Healthy/20211231_125945 (Custom).jpg,Healthy,5,1906
+dataset/paho leabes/Healthy/20211231_130221 (Custom).jpg,Healthy,5,1931
+dataset/paho leabes/Healthy/20211231_130229 (Custom).jpg,Healthy,5,1932
+dataset/paho leabes/Healthy/20211231_130238 (Custom).jpg,Healthy,5,1933
+dataset/paho leabes/Healthy/20211231_130253 (Custom).jpg,Healthy,5,1935
+dataset/paho leabes/Healthy/20211231_154911 (Custom).jpg,Healthy,5,1947
+dataset/paho leabes/Healthy/20211231_154928 (Custom).jpg,Healthy,5,1949
+dataset/paho leabes/Healthy/20211231_154939 (Custom).jpg,Healthy,5,1950
+dataset/paho leabes/Healthy/20211231_155015 (Custom).jpg,Healthy,5,1951
+dataset/paho leabes/Healthy/20211231_155223 (Custom).jpg,Healthy,5,1963
+dataset/paho leabes/Healthy/20211231_155308 (Custom).jpg,Healthy,5,1968
+dataset/paho leabes/Healthy/20211231_155427 (Custom).jpg,Healthy,5,1978
+dataset/paho leabes/Healthy/20211231_155515 (Custom).jpg,Healthy,5,1983
+dataset/paho leabes/Healthy/20211231_155606 (Custom).jpg,Healthy,5,1987
+dataset/paho leabes/Healthy/20211231_155615 (Custom).jpg,Healthy,5,1987
+dataset/paho leabes/Healthy/20211231_155704 (Custom).jpg,Healthy,5,1963
+dataset/paho leabes/Healthy/20211231_155725 (Custom).jpg,Healthy,5,1968
+dataset/paho leabes/Healthy/20211231_155743 (Custom).jpg,Healthy,5,1993
+dataset/paho leabes/Healthy/20211231_155753 (Custom).jpg,Healthy,5,1994
+dataset/paho leabes/Healthy/20211231_155831 (Custom).jpg,Healthy,5,1998
+dataset/paho leabes/Healthy/20211231_155850 (Custom).jpg,Healthy,5,1935
+dataset/paho leabes/Healthy/20211231_155936 (Custom).jpg,Healthy,5,1947
+dataset/paho leabes/Healthy/20211231_160000 (Custom).jpg,Healthy,5,2004
+dataset/paho leabes/Healthy/20211231_160312 (Custom).jpg,Healthy,5,1968
+dataset/paho leabes/Healthy/20211231_160335 (Custom).jpg,Healthy,5,1963
+dataset/paho leabes/Healthy/20211231_160338 (Custom).jpg,Healthy,5,2012
+dataset/paho leabes/Healthy/20211231_160356 (Custom).jpg,Healthy,5,2016
+dataset/paho leabes/Healthy/20211231_160409 (Custom).jpg,Healthy,5,2019
+dataset/paho leabes/Healthy/20211231_160422 (Custom).jpg,Healthy,5,2021
+dataset/paho leabes/Healthy/20211231_160431 (Custom).jpg,Healthy,5,2022
+dataset/paho leabes/Healthy/20211231_160444 (Custom).jpg,Healthy,5,2025
+dataset/paho leabes/Healthy/20211231_160455 (Custom).jpg,Healthy,5,2026
+dataset/paho leabes/Healthy/20211231_160500 (Custom).jpg,Healthy,5,2027
+dataset/paho leabes/Healthy/20211231_160504 (Custom).jpg,Healthy,5,1987
+dataset/paho leabes/Healthy/20211231_160654 (Custom).jpg,Healthy,5,2039
+dataset/paho leabes/Healthy/20211231_160656 (Custom).jpg,Healthy,5,2040
+dataset/paho leabes/Healthy/20211231_160709 (Custom).jpg,Healthy,5,2043
+dataset/paho leabes/Healthy/20211231_161024 (Custom).jpg,Healthy,5,2073
+dataset/paho leabes/Healthy/20211231_161132 (Custom).jpg,Healthy,5,2087
+dataset/paho leabes/Healthy/20211231_161137 (Custom).jpg,Healthy,5,2088
+dataset/paho leabes/Healthy/20211231_161254 (Custom).jpg,Healthy,5,2093
+dataset/paho leabes/Healthy/20211231_161321 (Custom).jpg,Healthy,5,2095
+dataset/paho leabes/Healthy/20211231_161403 (Custom).jpg,Healthy,5,2103
+dataset/paho leabes/Healthy/20211231_161454 (Custom).jpg,Healthy,5,2106
+dataset/paho leabes/Healthy/20211231_161523 (Custom).jpg,Healthy,5,2113
+dataset/paho leabes/Healthy/20211231_161529 (Custom).jpg,Healthy,5,1963
+dataset/paho leabes/Healthy/20211231_161554 (Custom).jpg,Healthy,5,2117
+dataset/paho leabes/Healthy/20211231_161700 (Custom).jpg,Healthy,5,1963
+dataset/paho leabes/Healthy/20211231_161832 (Custom).jpg,Healthy,5,2132
+dataset/paho leabes/Healthy/20211231_162005 (Custom).jpg,Healthy,5,2146
+dataset/paho leabes/Healthy/20211231_162055 (Custom).jpg,Healthy,5,2150
+dataset/paho leabes/Healthy/20211231_162105 (Custom).jpg,Healthy,5,2004
+dataset/paho leabes/Healthy/20211231_162108 (Custom).jpg,Healthy,5,2152
+dataset/paho leabes/Healthy/20211231_162131 (Custom).jpg,Healthy,5,2155
+dataset/paho leabes/Healthy/20211231_162151 (Custom).jpg,Healthy,5,2004
+dataset/paho leabes/Healthy/20211231_162227 (Custom).jpg,Healthy,5,2165
+dataset/paho leabes/Healthy/20211231_162233 (Custom).jpg,Healthy,5,2166
+dataset/paho leabes/Healthy/20211231_162301 (Custom).jpg,Healthy,5,2172
+dataset/paho leabes/Healthy/20211231_162422 (Custom).jpg,Healthy,5,2186
+dataset/paho leabes/Powdery Mildew/20211109_121418 (Custom).jpg,Powdery Mildew,6,2206
+dataset/paho leabes/Powdery Mildew/20211109_121737 (Custom).jpg,Powdery Mildew,6,2243
+dataset/paho leabes/Powdery Mildew/20211109_121741 (Custom).jpg,Powdery Mildew,6,2244
+dataset/paho leabes/Powdery Mildew/20211109_121758 (Custom).jpg,Powdery Mildew,6,2250
+dataset/paho leabes/Powdery Mildew/20211109_121832 (Custom).jpg,Powdery Mildew,6,2260
+dataset/paho leabes/Powdery Mildew/20211109_121835 (Custom).jpg,Powdery Mildew,6,2261
+dataset/paho leabes/Powdery Mildew/20211109_122018 (Custom).jpg,Powdery Mildew,6,2287
+dataset/paho leabes/Powdery Mildew/20211109_122024 (Custom).jpg,Powdery Mildew,6,2289
+dataset/paho leabes/Powdery Mildew/20211109_122040 (Custom).jpg,Powdery Mildew,6,2295
+dataset/paho leabes/Powdery Mildew/20211109_122046 (Custom).jpg,Powdery Mildew,6,2297
+dataset/paho leabes/Powdery Mildew/20211109_122118 (Custom).jpg,Powdery Mildew,6,2308
+dataset/paho leabes/Powdery Mildew/20211109_122128 (Custom).jpg,Powdery Mildew,6,2311
+dataset/paho leabes/Powdery Mildew/20211109_122136 (Custom).jpg,Powdery Mildew,6,2314
+dataset/paho leabes/Powdery Mildew/20211109_122223 (Custom).jpg,Powdery Mildew,6,2328
+dataset/paho leabes/Powdery Mildew/20211109_122245 (Custom).jpg,Powdery Mildew,6,2334
+dataset/paho leabes/Powdery Mildew/20211109_122259 (Custom).jpg,Powdery Mildew,6,2336
+dataset/paho leabes/Powdery Mildew/20211109_122309 (Custom).jpg,Powdery Mildew,6,2339
+dataset/paho leabes/Powdery Mildew/20211109_122340 (Custom).jpg,Powdery Mildew,6,2346
+dataset/paho leabes/Powdery Mildew/20211109_122345 (Custom).jpg,Powdery Mildew,6,2346
+dataset/paho leabes/Powdery Mildew/20211109_122347 (Custom).jpg,Powdery Mildew,6,2349
+dataset/paho leabes/Powdery Mildew/IMG_20211107_115151 (Custom).jpg,Powdery Mildew,6,2352
+dataset/paho leabes/Powdery Mildew/IMG_20211107_115446 (Custom).jpg,Powdery Mildew,6,2355
+dataset/paho leabes/Powdery Mildew/IMG_20211107_115453 (Custom).jpg,Powdery Mildew,6,2355
+dataset/paho leabes/Powdery Mildew/IMG_20211107_115520 (Custom).jpg,Powdery Mildew,6,2362
+dataset/paho leabes/Powdery Mildew/IMG_20211107_115603 (Custom).jpg,Powdery Mildew,6,2366
+dataset/paho leabes/Powdery Mildew/IMG_20211107_115957 (Custom).jpg,Powdery Mildew,6,2372
+dataset/paho leabes/Powdery Mildew/IMG_20211107_120124 (Custom).jpg,Powdery Mildew,6,2374
+dataset/paho leabes/Powdery Mildew/IMG_20211107_120339 (Custom).jpg,Powdery Mildew,6,2376
+dataset/paho leabes/Powdery Mildew/IMG_20211107_121305 (Custom).jpg,Powdery Mildew,6,2379
+dataset/paho leabes/Powdery Mildew/IMG_20211107_121443 (Custom).jpg,Powdery Mildew,6,2387
+dataset/paho leabes/Powdery Mildew/IMG_20211107_122358 (Custom).jpg,Powdery Mildew,6,2398
+dataset/paho leabes/Powdery Mildew/IMG_20211107_122401 (Custom).jpg,Powdery Mildew,6,2398
+dataset/paho leabes/Powdery Mildew/IMG_20211107_122406 (Custom).jpg,Powdery Mildew,6,2398
+dataset/paho leabes/Powdery Mildew/IMG_20211107_122443 (Custom).jpg,Powdery Mildew,6,2398
+dataset/paho leabes/Powdery Mildew/IMG_20211107_122453 (Custom).jpg,Powdery Mildew,6,2402
+dataset/paho leabes/Powdery Mildew/IMG_20211107_122456 (Custom).jpg,Powdery Mildew,6,2402
+dataset/paho leabes/Powdery Mildew/IMG_20211107_122502 (Custom).jpg,Powdery Mildew,6,2404
+dataset/paho leabes/Powdery Mildew/IMG_20211107_122505 (Custom).jpg,Powdery Mildew,6,2402
+dataset/paho leabes/Powdery Mildew/IMG_20211107_122643 (Custom).jpg,Powdery Mildew,6,2398
+dataset/paho leabes/Powdery Mildew/IMG_20211107_123127 (Custom).jpg,Powdery Mildew,6,2410
+dataset/paho leabes/Powdery Mildew/IMG_20211107_123130 (Custom).jpg,Powdery Mildew,6,2410
+dataset/paho leabes/Powdery Mildew/IMG_20211107_123511 (Custom).jpg,Powdery Mildew,6,2420
+dataset/paho leabes/Powdery Mildew/IMG_20211107_123520 (Custom).jpg,Powdery Mildew,6,2422
+dataset/paho leabes/Powdery Mildew/IMG_20211107_123654 (Custom).jpg,Powdery Mildew,6,2434
+dataset/paho leabes/Powdery Mildew/IMG_20211107_123821 (Custom).jpg,Powdery Mildew,6,2440
+dataset/paho leabes/Powdery Mildew/IMG_20211107_123830 (Custom).jpg,Powdery Mildew,6,2441
+dataset/paho leabes/Powdery Mildew/IMG_20211107_123832 (Custom).jpg,Powdery Mildew,6,2441
+dataset/paho leabes/Powdery Mildew/IMG_20211107_123852 (Custom).jpg,Powdery Mildew,6,2445
+dataset/paho leabes/Powdery Mildew/IMG_20211107_123908 (Custom).jpg,Powdery Mildew,6,2447
+dataset/paho leabes/Powdery Mildew/IMG_20211107_124022 (Custom).jpg,Powdery Mildew,6,2460
+dataset/paho leabes/Powdery Mildew/IMG_20211107_124047 (Custom).jpg,Powdery Mildew,6,2467
+dataset/paho leabes/Powdery Mildew/IMG_20211107_124133 (Custom).jpg,Powdery Mildew,6,2476
+dataset/paho leabes/Powdery Mildew/IMG_20211107_124455 (Custom).jpg,Powdery Mildew,6,2482
+dataset/paho leabes/Powdery Mildew/IMG_20211107_124507 (Custom).jpg,Powdery Mildew,6,2485
+dataset/paho leabes/Powdery Mildew/IMG_20211107_124708 (Custom).jpg,Powdery Mildew,6,2493
+dataset/paho leabes/Powdery Mildew/IMG_20211107_124711 (Custom).jpg,Powdery Mildew,6,2493
+dataset/paho leabes/Powdery Mildew/IMG_20211107_124910 (Custom).jpg,Powdery Mildew,6,2495
+dataset/paho leabes/Powdery Mildew/IMG_20211107_125050 (Custom).jpg,Powdery Mildew,6,2508
+dataset/paho leabes/Powdery Mildew/IMG_20211107_125147 (Custom).jpg,Powdery Mildew,6,2515
+dataset/paho leabes/Powdery Mildew/IMG_20211107_125209 (Custom).jpg,Powdery Mildew,6,2518
+dataset/paho leabes/Powdery Mildew/IMG_20211107_125219 (Custom).jpg,Powdery Mildew,6,2520
+dataset/paho leabes/Powdery Mildew/IMG_20211107_125242 (Custom).jpg,Powdery Mildew,6,2525
+dataset/paho leabes/Powdery Mildew/IMG_20211107_125245 (Custom).jpg,Powdery Mildew,6,2525
+dataset/paho leabes/Powdery Mildew/IMG_20211107_125301 (Custom).jpg,Powdery Mildew,6,2526
+dataset/paho leabes/Powdery Mildew/IMG_20211107_125336 (Custom).jpg,Powdery Mildew,6,2531
+dataset/paho leabes/Powdery Mildew/IMG_20211107_125417 (Custom).jpg,Powdery Mildew,6,2538
+dataset/paho leabes/Powdery Mildew/IMG_20211107_125423 (Custom).jpg,Powdery Mildew,6,2538
+dataset/paho leabes/Powdery Mildew/IMG_20211107_125447 (Custom).jpg,Powdery Mildew,6,2398
+dataset/paho leabes/Powdery Mildew/IMG_20211107_125450 (Custom).jpg,Powdery Mildew,6,2540
+dataset/paho leabes/Powdery Mildew/IMG_20211107_125453 (Custom).jpg,Powdery Mildew,6,2540
+dataset/paho leabes/Powdery Mildew/IMG_20211107_125744 (Custom).jpg,Powdery Mildew,6,2546
+dataset/paho leabes/Powdery Mildew/IMG_20211107_125816 (Custom).jpg,Powdery Mildew,6,2493
+dataset/paho leabes/Powdery Mildew/IMG_20211107_125833 (Custom).jpg,Powdery Mildew,6,2550
+dataset/paho leabes/Powdery Mildew/IMG_20211107_125922 (Custom).jpg,Powdery Mildew,6,2555
+dataset/paho leabes/Powdery Mildew/IMG_20211107_130112 (Custom).jpg,Powdery Mildew,6,2574
+dataset/paho leabes/Sooty Mould/IMG_20211108_120827 (Custom).jpg,Sooty Mould,7,2593
+dataset/paho leabes/Sooty Mould/IMG_20211108_120927 (Custom).jpg,Sooty Mould,7,2603
+dataset/paho leabes/Sooty Mould/IMG_20211108_120937 (Custom).jpg,Sooty Mould,7,2605
+dataset/paho leabes/Sooty Mould/IMG_20211108_121321 (Custom).jpg,Sooty Mould,7,2618
+dataset/paho leabes/Sooty Mould/IMG_20211108_121329 (Custom).jpg,Sooty Mould,7,2620
+dataset/paho leabes/Sooty Mould/IMG_20211108_121628 (Custom).jpg,Sooty Mould,7,2638
+dataset/paho leabes/Sooty Mould/IMG_20211108_121652 (Custom).jpg,Sooty Mould,7,2643
+dataset/paho leabes/Sooty Mould/IMG_20211108_121904 (Custom).jpg,Sooty Mould,7,2648
+dataset/paho leabes/Sooty Mould/IMG_20211108_122019 (Custom).jpg,Sooty Mould,7,2657
+dataset/paho leabes/Sooty Mould/IMG_20211108_122030 (Custom).jpg,Sooty Mould,7,2660
+dataset/paho leabes/Sooty Mould/IMG_20211108_122052 (Custom).jpg,Sooty Mould,7,2664
+dataset/paho leabes/Sooty Mould/IMG_20211108_122217 (Custom).jpg,Sooty Mould,7,2671
+dataset/paho leabes/Sooty Mould/IMG_20211108_122225 (Custom).jpg,Sooty Mould,7,2673
+dataset/paho leabes/Sooty Mould/IMG_20211108_122228 (Custom).jpg,Sooty Mould,7,2674
+dataset/paho leabes/Sooty Mould/IMG_20211108_122239 (Custom).jpg,Sooty Mould,7,2677
+dataset/paho leabes/Sooty Mould/IMG_20211108_122242 (Custom).jpg,Sooty Mould,7,2677
+dataset/paho leabes/Sooty Mould/IMG_20211108_122323 (Custom).jpg,Sooty Mould,7,2677
+dataset/paho leabes/Sooty Mould/IMG_20211108_122327 (Custom).jpg,Sooty Mould,7,2677
+dataset/paho leabes/Sooty Mould/IMG_20211108_122331 (Custom).jpg,Sooty Mould,7,2677
+dataset/paho leabes/Sooty Mould/IMG_20211108_122349 (Custom).jpg,Sooty Mould,7,2686
+dataset/paho leabes/Sooty Mould/IMG_20211108_122352 (Custom).jpg,Sooty Mould,7,2686
+dataset/paho leabes/Sooty Mould/IMG_20211108_122357 (Custom).jpg,Sooty Mould,7,2686
+dataset/paho leabes/Sooty Mould/IMG_20211108_122425 (Custom).jpg,Sooty Mould,7,2691
+dataset/paho leabes/Sooty Mould/IMG_20211108_122504 (Custom).jpg,Sooty Mould,7,2648
+dataset/paho leabes/Sooty Mould/IMG_20211108_122514 (Custom).jpg,Sooty Mould,7,2699
+dataset/paho leabes/Sooty Mould/IMG_20211108_122517 (Custom).jpg,Sooty Mould,7,2699
+dataset/paho leabes/Sooty Mould/IMG_20211108_122702 (Custom).jpg,Sooty Mould,7,2710
+dataset/paho leabes/Sooty Mould/IMG_20211108_122723 (Custom).jpg,Sooty Mould,7,2677
+dataset/paho leabes/Sooty Mould/IMG_20211108_122726 (Custom).jpg,Sooty Mould,7,2677
+dataset/paho leabes/Sooty Mould/IMG_20211108_122730 (Custom).jpg,Sooty Mould,7,2677
+dataset/paho leabes/Sooty Mould/IMG_20211108_122930 (Custom).jpg,Sooty Mould,7,2719
+dataset/paho leabes/Sooty Mould/IMG_20211108_122941 (Custom).jpg,Sooty Mould,7,2677
+dataset/paho leabes/Sooty Mould/IMG_20211108_122943 (Custom).jpg,Sooty Mould,7,2677
+dataset/paho leabes/Sooty Mould/IMG_20211108_122954 (Custom).jpg,Sooty Mould,7,2722
+dataset/paho leabes/Sooty Mould/IMG_20211108_123108 (Custom).jpg,Sooty Mould,7,2741
+dataset/paho leabes/Sooty Mould/IMG_20211108_123206 (Custom).jpg,Sooty Mould,7,2754
+dataset/paho leabes/Sooty Mould/IMG_20211108_123233 (Custom).jpg,Sooty Mould,7,2758
+dataset/paho leabes/Sooty Mould/IMG_20211108_123257 (Custom).jpg,Sooty Mould,7,2763
+dataset/paho leabes/Sooty Mould/IMG_20211108_123302 (Custom).jpg,Sooty Mould,7,2765
+dataset/paho leabes/Sooty Mould/IMG_20211108_123427 (Custom).jpg,Sooty Mould,7,2768
+dataset/paho leabes/Sooty Mould/IMG_20211108_123537 (Custom).jpg,Sooty Mould,7,2677
+dataset/paho leabes/Sooty Mould/IMG_20211108_123612 (Custom).jpg,Sooty Mould,7,2790
+dataset/paho leabes/Sooty Mould/IMG_20211211_154052 (Custom).jpg,Sooty Mould,7,2800
+dataset/paho leabes/Sooty Mould/IMG_20211211_154127 (Custom).jpg,Sooty Mould,7,2806
+dataset/paho leabes/Sooty Mould/IMG_20211211_154210 (Custom).jpg,Sooty Mould,7,2812
+dataset/paho leabes/Sooty Mould/IMG_20211211_154220 (Custom).jpg,Sooty Mould,7,2812
+dataset/paho leabes/Sooty Mould/IMG_20211211_154235 (Custom).jpg,Sooty Mould,7,2815
+dataset/paho leabes/Sooty Mould/IMG_20211211_154416 (Custom).jpg,Sooty Mould,7,2824
+dataset/paho leabes/Sooty Mould/IMG_20211211_154421 (Custom).jpg,Sooty Mould,7,2824
+dataset/paho leabes/Sooty Mould/IMG_20211211_154808 (Custom).jpg,Sooty Mould,7,2830
+dataset/paho leabes/Sooty Mould/IMG_20211211_154816 (Custom).jpg,Sooty Mould,7,2832
+dataset/paho leabes/Sooty Mould/IMG_20211211_154819 (Custom).jpg,Sooty Mould,7,2832
+dataset/paho leabes/Sooty Mould/IMG_20211211_154825 (Custom).jpg,Sooty Mould,7,2832
+dataset/paho leabes/Sooty Mould/IMG_20211211_155353 (Custom).jpg,Sooty Mould,7,2849
+dataset/paho leabes/Sooty Mould/IMG_20211211_155443 (Custom).jpg,Sooty Mould,7,2853
+dataset/paho leabes/Sooty Mould/IMG_20211211_155450 (Custom).jpg,Sooty Mould,7,2855
+dataset/paho leabes/Sooty Mould/IMG_20211211_155507 (Custom).jpg,Sooty Mould,7,2857
+dataset/paho leabes/Sooty Mould/IMG_20211211_155525 (Custom).jpg,Sooty Mould,7,2861
+dataset/paho leabes/Sooty Mould/IMG_20211211_155530 (Custom).jpg,Sooty Mould,7,2857
+dataset/paho leabes/Sooty Mould/IMG_20211211_160001 (Custom).jpg,Sooty Mould,7,2857
+dataset/paho leabes/Sooty Mould/IMG_20211212_143042 (Custom).jpg,Sooty Mould,7,2870
+dataset/paho leabes/Sooty Mould/IMG_20211212_143049 (Custom).jpg,Sooty Mould,7,2872
+dataset/paho leabes/Sooty Mould/IMG_20211212_143053 (Custom).jpg,Sooty Mould,7,2873
+dataset/paho leabes/Sooty Mould/IMG_20211212_143223 (Custom).jpg,Sooty Mould,7,2886
+dataset/paho leabes/Sooty Mould/IMG_20211212_143337 (Custom).jpg,Sooty Mould,7,2900
+dataset/paho leabes/Sooty Mould/IMG_20211212_144843 (Custom).jpg,Sooty Mould,7,2904
+dataset/paho leabes/Sooty Mould/IMG_20211212_145125 (Custom).jpg,Sooty Mould,7,2912
+dataset/paho leabes/Sooty Mould/IMG_20211212_145129 (Custom).jpg,Sooty Mould,7,2913
+dataset/paho leabes/Sooty Mould/IMG_20211212_145218 (Custom).jpg,Sooty Mould,7,2919
+dataset/paho leabes/Sooty Mould/IMG_20211212_145311 (Custom).jpg,Sooty Mould,7,2928
+dataset/paho leabes/Sooty Mould/IMG_20211212_145406 (Custom).jpg,Sooty Mould,7,2939
+dataset/paho leabes/Sooty Mould/IMG_20211212_145408 (Custom).jpg,Sooty Mould,7,2940
+dataset/paho leabes/Sooty Mould/IMG_20211212_150321 (Custom).jpg,Sooty Mould,7,2945
+dataset/paho leabes/Sooty Mould/IMG_20211212_150358 (Custom).jpg,Sooty Mould,7,2950
+dataset/paho leabes/Sooty Mould/IMG_20211212_150412 (Custom).jpg,Sooty Mould,7,2952

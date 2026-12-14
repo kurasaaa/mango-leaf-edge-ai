@@ -1,0 +1,279 @@
+{
+  "dataset_root": "<project>/dataset\\paho leabes",
+  "classes": [
+    "Anthracnose",
+    "Bacterial Canker",
+    "Cutting Weevil",
+    "Die Back",
+    "Gall Midge",
+    "Healthy",
+    "Powdery Mildew",
+    "Sooty Mould"
+  ],
+  "counts": {
+    "Anthracnose": 500,
+    "Bacterial Canker": 500,
+    "Cutting Weevil": 500,
+    "Die Back": 500,
+    "Gall Midge": 500,
+    "Healthy": 500,
+    "Powdery Mildew": 500,
+    "Sooty Mould": 500
+  },
+  "total_images": 4000,
+  "non_image_files": [],
+  "extensions": {
+    ".jpg": 4000
+  },
+  "formats": {
+    "JPEG": 4000
+  },
+  "dimensions": {
+    "320x240": 1415,
+    "240x320": 1271,
+    "240x240": 1187,
+    "320x220": 5,
+    "320x228": 4,
+    "320x226": 4,
+    "320x229": 3,
+    "320x212": 3,
+    "320x195": 3,
+    "240x262": 3,
+    "320x223": 2,
+    "240x299": 2,
+    "217x320": 2,
+    "320x175": 2,
+    "320x221": 2,
+    "320x179": 2,
+    "240x297": 2,
+    "320x205": 2,
+    "320x209": 2,
+    "320x230": 2,
+    "320x237": 2,
+    "320x218": 2,
+    "320x227": 2,
+    "320x206": 2,
+    "320x200": 2,
+    "320x197": 2,
+    "320x219": 2,
+    "240x245": 2,
+    "224x320": 2,
+    "320x92": 1,
+    "320x86": 1,
+    "282x240": 1,
+    "302x240": 1,
+    "292x240": 1,
+    "300x240": 1,
+    "314x240": 1,
+    "240x273": 1,
+    "320x162": 1,
+    "320x173": 1,
+    "320x213": 1,
+    "240x272": 1,
+    "240x263": 1,
+    "320x239": 1,
+    "320x232": 1,
+    "320x211": 1,
+    "219x320": 1,
+    "234x320": 1,
+    "262x240": 1,
+    "309x240": 1,
+    "187x320": 1,
+    "240x285": 1,
+    "320x166": 1,
+    "320x199": 1,
+    "307x240": 1,
+    "288x240": 1,
+    "304x240": 1,
+    "240x290": 1,
+    "320x70": 1,
+    "320x193": 1,
+    "240x265": 1,
+    "229x320": 1,
+    "214x320": 1,
+    "320x171": 1,
+    "313x240": 1,
+    "305x240": 1,
+    "320x214": 1,
+    "320x217": 1,
+    "320x222": 1,
+    "240x271": 1,
+    "320x224": 1,
+    "320x238": 1,
+    "240x308": 1,
+    "226x320": 1,
+    "320x160": 1,
+    "320x207": 1,
+    "284x240": 1,
+    "238x320": 1,
+    "240x306": 1,
+    "218x320": 1,
+    "320x210": 1,
+    "244x240": 1,
+    "297x240": 1,
+    "320x182": 1,
+    "249x240": 1,
+    "210x320": 1,
+    "237x320": 1,
+    "240x283": 1,
+    "240x317": 1,
+    "240x246": 1,
+    "240x282": 1,
+    "266x240": 1,
+    "189x320": 1,
+    "213x320": 1
+  },
+  "corrupt": [],
+  "existing_splits": {
+    "None": 4000
+  },
+  "imbalance_ratio_max_min": 1.0,
+  "exact_duplicate_groups": 21,
+  "exact_duplicate_extra_files": 21,
+  "filename_capture_groups": 255,
+  "copy_named_files": 276,
+  "grouping_pairs_by_method": {
+    "md5": 21,
+    "phash": 275,
+    "embedding": 1334
+  },
+  "cross_class_near_duplicate_pairs": 0,
+  "grouping": {
+    "n_groups": 2955,
+    "capture_links": 309,
+    "pair_links": 1630,
+    "burst_links": 0,
+    "largest_group": 64,
+    "groups_with_multiple_images": 585,
+    "images_in_multi_groups": 1630,
+    "cross_class_groups": []
+  },
+  "group_size_histogram": {
+    "1": 2370,
+    "2": 414,
+    "3": 78,
+    "4": 54,
+    "5": 12,
+    "6": 9,
+    "7": 5,
+    "8": 3,
+    "9": 3,
+    "11": 1,
+    "12": 3,
+    "17": 1,
+    "24": 1,
+    "64": 1
+  },
+  "files_without_timestamp": 0,
+  "timestamp_date_range": {
+    "Anthracnose": [
+      "2021-10-08",
+      "2021-10-11"
+    ],
+    "Bacterial Canker": [
+      "2021-11-06",
+      "2021-11-06"
+    ],
+    "Cutting Weevil": [
+      "2021-10-11",
+      "2021-10-11"
+    ],
+    "Die Back": [
+      "2021-10-27",
+      "2021-11-29"
+    ],
+    "Gall Midge": [
+      "2021-11-06",
+      "2021-11-06"
+    ],
+    "Healthy": [
+      "2021-12-31",
+      "2021-12-31"
+    ],
+    "Powdery Mildew": [
+      "2021-11-07",
+      "2021-11-09"
+    ],
+    "Sooty Mould": [
+      "2021-11-08",
+      "2021-12-12"
+    ]
+  },
+  "median_gap_seconds": {
+    "Anthracnose": 4.0,
+    "Bacterial Canker": 4.0,
+    "Cutting Weevil": 0.0,
+    "Die Back": 4.0,
+    "Gall Midge": 3.0,
+    "Healthy": 6.0,
+    "Powdery Mildew": 3.0,
+    "Sooty Mould": 4.0
+  },
+  "fraction_gaps_le_5s": {
+    "Anthracnose": 0.735,
+    "Bacterial Canker": 0.711,
+    "Cutting Weevil": 0.89,
+    "Die Back": 0.655,
+    "Gall Midge": 0.804,
+    "Healthy": 0.491,
+    "Powdery Mildew": 0.766,
+    "Sooty Mould": 0.784
+  },
+  "phash_threshold": 0,
+  "embedding_threshold": 0.9,
+  "excluded": 0,
+  "embedding_threshold_sweep": [
+    {
+      "threshold": 0.97,
+      "groups": 3673,
+      "largest_group": 4,
+      "cross_class_pairs": 0,
+      "cross_class_groups": 0
+    },
+    {
+      "threshold": 0.95,
+      "groups": 3611,
+      "largest_group": 6,
+      "cross_class_pairs": 0,
+      "cross_class_groups": 0
+    },
+    {
+      "threshold": 0.93,
+      "groups": 3464,
+      "largest_group": 11,
+      "cross_class_pairs": 0,
+      "cross_class_groups": 0
+    },
+    {
+      "threshold": 0.91,
+      "groups": 3154,
+      "largest_group": 22,
+      "cross_class_pairs": 0,
+      "cross_class_groups": 0
+    },
+    {
+      "threshold": 0.9,
+      "groups": 2955,
+      "largest_group": 64,
+      "cross_class_pairs": 0,
+      "cross_class_groups": 0
+    },
+    {
+      "threshold": 0.89,
+      "groups": 2670,
+      "largest_group": 88,
+      "cross_class_pairs": 0,
+      "cross_class_groups": 0
+    },
+    {
+      "threshold": 0.88,
+      "groups": 2357,
+      "largest_group": 135,
+      "cross_class_pairs": 0,
+      "cross_class_groups": 0
+    }
+  ],
+  "cross_class_pairs_in_scanned_band": 3,
+  "status": "COMPLETED",
+  "runtime_seconds": 79.5
+}

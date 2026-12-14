@@ -1,0 +1,39 @@
+# secrets
+.env
+# python / IDE
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.idea/
+.vscode/
+# dataset, generated data, images, local DBs, logs
+dataset/
+data/samples/
+data/scans/
+data/simulation_scans/
+data/raw/
+data/processed/
+*.db
+logs/
+# archives / backups
+*.tgz
+*.zip
+*.rar
+*.bak
+# large or regenerable models (Keras checkpoints ~24 MB each, smoke-test output)
+models/keras/*.keras
+models/smoke/
+models/smoke_model_info.json
+reports/smoke/
+reports/*.npy
+# AI-assistant notes, drafts, personal runbook (contains Wi-Fi credentials)
+CLAUDE.md
+context.md
+graphify-out/
+PI_SETUP_RUNBOOK.md
+conduct/
+*.docx
+*.pdf
+models/tflite/mango_leaf_mobilenetv2_float16.tflite

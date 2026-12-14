@@ -1,0 +1,73 @@
+{
+  "dataset_root": "C:\\Users\\victo\\OneDrive\\Documents\\My Projects\\MANGO INNOV\\dataset\\paho leabes",
+  "seed": 42,
+  "ratios": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "classes": [
+    "Anthracnose",
+    "Bacterial Canker",
+    "Cutting Weevil",
+    "Die Back",
+    "Gall Midge",
+    "Healthy",
+    "Powdery Mildew",
+    "Sooty Mould"
+  ],
+  "excluded_images": 0,
+  "grouping": {
+    "n_groups": 2955,
+    "capture_links": 309,
+    "pair_links": 1630,
+    "burst_links": 0,
+    "largest_group": 64,
+    "groups_with_multiple_images": 585,
+    "images_in_multi_groups": 1630,
+    "cross_class_groups": []
+  },
+  "counts": {
+    "train": {
+      "Anthracnose": 350,
+      "Bacterial Canker": 350,
+      "Cutting Weevil": 348,
+      "Die Back": 350,
+      "Gall Midge": 350,
+      "Healthy": 350,
+      "Powdery Mildew": 350,
+      "Sooty Mould": 350
+    },
+    "val": {
+      "Anthracnose": 75,
+      "Bacterial Canker": 75,
+      "Cutting Weevil": 76,
+      "Die Back": 75,
+      "Gall Midge": 75,
+      "Healthy": 75,
+      "Powdery Mildew": 75,
+      "Sooty Mould": 75
+    },
+    "test": {
+      "Anthracnose": 75,
+      "Bacterial Canker": 75,
+      "Cutting Weevil": 76,
+      "Die Back": 75,
+      "Gall Midge": 75,
+      "Healthy": 75,
+      "Powdery Mildew": 75,
+      "Sooty Mould": 75
+    }
+  },
+  "totals": {
+    "train": 2798,
+    "val": 601,
+    "test": 601
+  },
+  "groups_per_split": {
+    "train": 2070,
+    "val": 442,
+    "test": 443
+  },
+  "leaking_groups": 0
+}

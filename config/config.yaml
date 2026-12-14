@@ -1,0 +1,131 @@
+# Central configuration for the Mango Leaf Edge-AI Diagnostic System.
+# Paths are relative to the project root unless absolute.
+# Selected values can be overridden with environment variables (see .env.example).
+
+paths:
+  dataset_dir: "dataset/paho leabes"   # auto-discovery is used if this does not exist
+  splits_dir: data/splits               # train/val/test manifests (CSV) - images are NOT copied
+  samples_dir: data/samples             # small held-out TEST images for simulation on the Pi
+  keras_dir: models/keras
+  tflite_dir: models/tflite
+  best_keras_model: models/keras/best_model.keras
+  final_keras_model: models/keras/final_model.keras
+  tflite_model: models/tflite/mango_leaf_mobilenetv2.tflite
+  labels_file: models/labels.json
+  cam_weights: models/tflite/cam_weights.npz
+  model_info: models/model_info.json
+  reports_dir: reports
+  logs_dir: logs
+  database: data/scans.db
+  scan_images_dir: data/scans
+
+dataset:
+  image_extensions: [".jpg", ".jpeg", ".png", ".bmp", ".webp"]
+  split_ratios: {train: 0.70, val: 0.15, test: 0.15}
+  seed: 42
+  # Leakage control (see reports/dataset_audit.md for the evidence behind these values)
+  phash_max_hamming: 0          # perceptual-hash distance (64-bit) treated as near-duplicate
+  embedding_min_cosine: 0.90    # MobileNetV2 feature cosine similarity treated as near-duplicate
+  burst_max_gap_seconds: 0      # >0 groups photos of a class taken within N s of each other; 0 = off
+
+model:
+  architecture: MobileNetV2
+  image_size: 224
+  dropout: 0.3
+  alpha: 1.0
+
+training:
+  batch_size: 32
+  head_epochs: 15
+  head_learning_rate: 0.001
+  finetune: true
+  finetune_epochs: 20
+  finetune_learning_rate: 0.00001
+  finetune_from_layer: 100      # MobileNetV2 layers >= this index are unfrozen in phase B (BatchNorm kept frozen)
+  early_stopping_patience: 5
+  reduce_lr_patience: 2
+  class_weight_imbalance_ratio: 1.5   # use class weights only if max/min class count exceeds this
+  augmentation:
+    rotation_factor: 0.05       # +/- 18 degrees
+    translation: 0.08
+    zoom: 0.10
+    brightness: 0.10
+    contrast: 0.10
+    horizontal_flip: true
+    vertical_flip: true         # leaves are photographed lying flat; orientation is arbitrary
+
+inference:
+  # MANUAL operating point set by the user on 2026-10-01 (validation-selected value was 0.9913, see
+  # reports/threshold_analysis.md). Reason: the first real webcam captures of a healthy-looking leaf were all
+  # "Healthy" but at 0.93-0.98 confidence, so 0.9913 rejected every webcam image.
+  # Measured effect of 0.90 on dataset images (in-distribution): validation coverage 0.975 / accuracy of accepted
+  # 0.9983 (1 error accepted); test coverage 0.988 / accuracy of accepted 0.9983 (1 error accepted of 601).
+  # NOT calibrated on webcam data. Re-selecting with `python -m src.evaluate --select-threshold` overwrites both
+  # lines below (source -> validation).
+  confidence_threshold: 0.9000
+  confidence_threshold_source: manual   # manual | validation
+  threshold_retention: 0.95     # selection rule: keep this share of CORRECT validation predictions
+  camera_index: 0
+  # Capture resolution requested from the webcam (it falls back to the nearest mode it supports). 1280x720 gives
+  # the ROI crop ~900x650 px; the CNN input is 224x224, segmentation works at its own work_size.
+  camera_width: 1280
+  camera_height: 720
+  preview_width: 960            # live-view stream width (analysis always uses the full-resolution frame)
+  # Optional V4L2 controls applied when the camera opens (Linux, needs v4l-utils). List the names/ranges with
+  #   v4l2-ctl -d /dev/video0 -l
+  # They differ between webcam models. Example for a fixed exposure under the lighting rig
+  # (auto_exposure 1 = manual, 3 = auto):
+  #   camera_controls: {auto_exposure: 1, exposure_time_absolute: 150, gain: 0, power_line_frequency: 2}
+  camera_controls: {}
+  # Capture guide rectangle as fractions of the frame (x, y, w, h). The ROI is what gets analysed.
+  roi: [0.15, 0.05, 0.70, 0.90]
+  num_threads: 4
+  # What the CNN classifies: camera = square crop around the segmented leaf for webcam captures only (uploads and
+  # dataset evaluation use the whole image, as in training); always | never. Evidence (2026-10-01): on 12 webcam
+  # captures of a healthy-looking leaf, confidence rose from 0.55-0.98 (whole capture area) to 0.96-1.00 (crop)
+  # with 11/12 Healthy (whole: 12/12 Healthy, but 7/12 below 0.90); diseased-looking leaves kept their class.
+  # Cost if applied to dataset images (validation): accuracy 0.9950 -> 0.9884, coverage@0.90 0.975 -> 0.958 -
+  # which is why it is NOT used for uploads. Few, unlabelled webcam images: re-check with labelled captures.
+  classify_leaf_crop: camera
+  leaf_crop_margin: 0.12
+
+quality:
+  # Heuristic image-quality gates. NOT validated detectors - they only warn / block obvious failures.
+  min_mean_brightness: 50
+  max_mean_brightness: 235
+  max_saturated_fraction: 0.25      # fraction of pixels at >=250 in V channel (glare)
+  min_blur_variance: 25.0           # variance of Laplacian on 224px grey image -> "blurry" warning
+  # below this -> "severe_blur" (forces UNCERTAIN). Validation images: min 20.7; Gaussian-blurred (sigma>=3): <= 4.7
+  severe_blur_variance: 10.0
+  min_leaf_fraction: 0.03           # leaf mask area / image area
+  max_leaf_fraction: 0.95
+  max_significant_components: 1     # components scoring >= secondary_component_ratio x the leaf's leaf-likeness score
+  secondary_component_ratio: 0.35
+  block_on_failure: false           # if true, any failed gate makes the result UNCERTAIN; if false, it only warns
+  # these quality codes make the result UNCERTAIN regardless of CNN confidence.
+  # multiple_leaves: added 2026-10-01 after a webcam test with a healthy + a sooty-mould leaf in view gave a
+  # confident "Sooty Mould" diagnosis. Counting uses the leaf-likeness score (not area), so background edges
+  # (table, dark corners) do not count; it fires on 3/601 single-leaf VALIDATION images (2 Bacterial Canker,
+  # 1 Die Back; curled/fragmented leaves) - those ask for a recapture, an accepted cost.
+  force_uncertain_codes: [no_leaf, severe_blur, multiple_leaves]
+
+segmentation:
+  work_size: 320                    # longest side used for segmentation
+  border_fraction: 0.06             # border strip used to model the background colour
+  min_background_distance: 12.0     # floor on the Lab distance threshold
+  morph_kernel: 5
+  # Regions whose Lab b* is this much BELOW the background (bluish: cloth, panels, screens) are treated as
+  # clutter, not leaf. Validation leaves: min -6.0. Heuristic, tuned on val + webcam captures.
+  max_blue_shift: -7.0
+
+server:
+  host: 0.0.0.0
+  port: 5000
+
+notifications:
+  enabled: false                    # dashboard works without any notification service
+  backend: telegram                 # telegram | mock
+  notify_on_uncertain: false
+  notify_on_healthy: false
+  suppress_repeat: true             # same disease + same severity as the previous alert -> suppressed
+  cooldown_minutes: 0               # optional: also suppress any alert within N minutes of the last one

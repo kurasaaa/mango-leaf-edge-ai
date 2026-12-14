@@ -1,0 +1,52 @@
+# Visible affected-area estimation and PROTOTYPE severity grading.
+#
+# IMPORTANT - READ BEFORE USING THE GRADES
+#   * The grade bands below are PROTOTYPE OPERATIONAL THRESHOLDS chosen for this prototype's
+#     user interface. They are NOT taken from an agronomic standard and have NOT been validated
+#     against expert severity assessments. The dataset contains no severity labels.
+#   * The dashboard therefore always shows the numeric estimate and labels the grade
+#     "prototype - not validated".
+#   * To validate: collect leaves with manually measured affected-area % (e.g. traced in ImageJ),
+#     compare with the automated estimate (MAE, correlation), and agree bands with a plant
+#     pathologist. Then set `validated: true` and document the source in `basis`.
+
+validated: false
+basis: >-
+  Arbitrary equal-emphasis bands for prototype demonstration only. No agronomic source.
+  No ground-truth severity annotations were available.
+
+# Grades are applied to affected_area_percent for confident, non-healthy predictions.
+grades:
+  - {name: "Low", max_percent: 10.0}
+  - {name: "Moderate", max_percent: 25.0}
+  - {name: "High", max_percent: 100.0}
+
+# Colour rule used to separate healthy tissue from visibly affected tissue INSIDE the leaf mask
+# (OpenCV HSV: H 0-179, S/V 0-255). Pixels that are not "healthy green" count as affected
+# (brown/black lesions, yellowing, white powder, sooty coating). Specular glare is excluded
+# from both numerator and denominator.
+affected_area_rule:
+  healthy_hue_min: 28
+  healthy_hue_max: 95
+  healthy_sat_min: 45
+  healthy_val_min: 40
+  glare_val_min: 235
+  glare_sat_max: 40
+  edge_erosion_px: 3            # ignore the leaf rim, where leaf and background pixels blend
+  min_leaf_pixels: 1500
+
+# Whether the colour rule is meaningful for the damage type of each class.
+#   supported     - damage is visible as discolouration; estimate shown and graded (prototype)
+#   experimental  - damage only partly visible as discolouration; estimate shown with a warning, not graded
+#   not_supported - damage is not a discolouration (e.g. tissue removed); no estimate is reported
+#   baseline      - healthy class: the value is shown as estimator noise (veins, shadows), not graded
+class_applicability:
+  Anthracnose: supported
+  Bacterial Canker: supported
+  Die Back: supported
+  Powdery Mildew: supported
+  Sooty Mould: supported
+  Gall Midge: experimental
+  Cutting Weevil: not_supported
+  Healthy: baseline
+default_applicability: experimental

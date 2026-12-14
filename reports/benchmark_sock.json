@@ -1,0 +1,87 @@
+{
+  "host": "sock",
+  "device": "Raspberry Pi 4 Model B Rev 1.5",
+  "is_raspberry_pi": true,
+  "platform": "Linux-6.12.75+rpt-rpi-v8-aarch64-with-glibc2.41",
+  "python": "3.13.5",
+  "cpu_count": 4,
+  "model": "mango_leaf_mobilenetv2.tflite",
+  "model_size_mb": 4.53,
+  "interpreter": "ai_edge_litert",
+  "threads": 4,
+  "images": 24,
+  "trials": 100,
+  "warmup": 5,
+  "model_load_ms": 58.8,
+  "stages_ms": {
+    "preprocess": {
+      "mean": 2.45,
+      "median": 2.43,
+      "std": 0.25,
+      "min": 1.98,
+      "max": 3.7,
+      "p95": 2.75,
+      "n": 100
+    },
+    "inference": {
+      "mean": 41.34,
+      "median": 41.68,
+      "std": 4.52,
+      "min": 33.16,
+      "max": 54.19,
+      "p95": 49.16,
+      "n": 100
+    },
+    "postprocess_gradcam": {
+      "mean": 2.48,
+      "median": 2.42,
+      "std": 0.23,
+      "min": 2.1,
+      "max": 3.14,
+      "p95": 2.96,
+      "n": 100
+    },
+    "segmentation": {
+      "mean": 23.6,
+      "median": 21.68,
+      "std": 5.15,
+      "min": 16.77,
+      "max": 38.79,
+      "p95": 32.55,
+      "n": 100
+    },
+    "quality": {
+      "mean": 4.66,
+      "median": 4.66,
+      "std": 0.4,
+      "min": 3.93,
+      "max": 5.88,
+      "p95": 5.42,
+      "n": 100
+    },
+    "severity": {
+      "mean": 3.18,
+      "median": 3.65,
+      "std": 1.39,
+      "min": 0.03,
+      "max": 4.99,
+      "p95": 4.62,
+      "n": 100
+    },
+    "total": {
+      "mean": 77.86,
+      "median": 77.62,
+      "std": 6.24,
+      "min": 61.84,
+      "max": 96.92,
+      "p95": 90.69,
+      "n": 100
+    }
+  },
+  "rss_mb_before_model": 48.6,
+  "rss_mb_after_model": 97.9,
+  "rss_mb_end": 115.0,
+  "process_cpu_percent_during_run": 229.6,
+  "note": "process CPU % can exceed 100 on multi-core (sum over cores)",
+  "wall_s": 8.5
+}

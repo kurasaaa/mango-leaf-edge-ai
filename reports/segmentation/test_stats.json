@@ -1,0 +1,97 @@
+{
+  "Anthracnose": {
+    "n": 75,
+    "segmentation_failures": 0,
+    "failure_rate": 0.0,
+    "failure_reasons": {},
+    "severity_available": 75,
+    "affected_pct_median": 34.0,
+    "affected_pct_iqr": [
+      9.3,
+      96.4
+    ]
+  },
+  "Bacterial Canker": {
+    "n": 75,
+    "segmentation_failures": 0,
+    "failure_rate": 0.0,
+    "failure_reasons": {},
+    "severity_available": 75,
+    "affected_pct_median": 16.6,
+    "affected_pct_iqr": [
+      10.9,
+      21.2
+    ]
+  },
+  "Cutting Weevil": {
+    "n": 76,
+    "segmentation_failures": 2,
+    "failure_rate": 0.026,
+    "failure_reasons": {
+      "Leaf too small or not detected": 2
+    },
+    "severity_available": 0,
+    "affected_pct_median": null,
+    "affected_pct_iqr": null
+  },
+  "Die Back": {
+    "n": 75,
+    "segmentation_failures": 0,
+    "failure_rate": 0.0,
+    "failure_reasons": {},
+    "severity_available": 75,
+    "affected_pct_median": 100.0,
+    "affected_pct_iqr": [
+      100.0,
+      100.0
+    ]
+  },
+  "Gall Midge": {
+    "n": 75,
+    "segmentation_failures": 0,
+    "failure_rate": 0.0,
+    "failure_reasons": {},
+    "severity_available": 75,
+    "affected_pct_median": 11.9,
+    "affected_pct_iqr": [
+      7.8,
+      22.0
+    ]
+  },
+  "Healthy": {
+    "n": 75,
+    "segmentation_failures": 0,
+    "failure_rate": 0.0,
+    "failure_reasons": {},
+    "severity_available": 75,
+    "affected_pct_median": 0.1,
+    "affected_pct_iqr": [
+      0.0,
+      0.7
+    ]
+  },
+  "Powdery Mildew": {
+    "n": 75,
+    "segmentation_failures": 0,
+    "failure_rate": 0.0,
+    "failure_reasons": {},
+    "severity_available": 75,
+    "affected_pct_median": 15.6,
+    "affected_pct_iqr": [
+      7.9,
+      44.6
+    ]
+  },
+  "Sooty Mould": {
+    "n": 75,
+    "segmentation_failures": 0,
+    "failure_rate": 0.0,
+    "failure_reasons": {},
+    "severity_available": 75,
+    "affected_pct_median": 17.0,
+    "affected_pct_iqr": [
+      12.2,
+      33.5
+    ]
+  }
+}

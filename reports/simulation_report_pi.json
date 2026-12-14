@@ -1,0 +1,215 @@
+{
+  "input": "data/samples",
+  "images": 24,
+  "analysed": 24,
+  "input_errors": [],
+  "unhandled_errors": 0,
+  "accuracy_all_labelled": 1.0,
+  "accuracy_confident_only": 1.0,
+  "uncertain": 0,
+  "uncertain_rate": 0.0,
+  "explanations_generated": 24,
+  "severity_available": 21,
+  "per_class": {
+    "Anthracnose": {
+      "n": 3,
+      "correct": 3,
+      "uncertain": 0,
+      "severity_available": 3,
+      "median_affected_pct": 99.8
+    },
+    "Bacterial Canker": {
+      "n": 3,
+      "correct": 3,
+      "uncertain": 0,
+      "severity_available": 3,
+      "median_affected_pct": 6.3
+    },
+    "Cutting Weevil": {
+      "n": 3,
+      "correct": 3,
+      "uncertain": 0,
+      "severity_available": 0,
+      "median_affected_pct": null
+    },
+    "Die Back": {
+      "n": 3,
+      "correct": 3,
+      "uncertain": 0,
+      "severity_available": 3,
+      "median_affected_pct": 100.0
+    },
+    "Gall Midge": {
+      "n": 3,
+      "correct": 3,
+      "uncertain": 0,
+      "severity_available": 3,
+      "median_affected_pct": 5.2
+    },
+    "Healthy": {
+      "n": 3,
+      "correct": 3,
+      "uncertain": 0,
+      "severity_available": 3,
+      "median_affected_pct": 0.0
+    },
+    "Powdery Mildew": {
+      "n": 3,
+      "correct": 3,
+      "uncertain": 0,
+      "severity_available": 3,
+      "median_affected_pct": 11.0
+    },
+    "Sooty Mould": {
+      "n": 3,
+      "correct": 3,
+      "uncertain": 0,
+      "severity_available": 3,
+      "median_affected_pct": 45.3
+    }
+  },
+  "timings_ms_this_machine": {
+    "preprocess_ms": {
+      "mean": 2.28,
+      "median": 2.29,
+      "min": 2.01,
+      "max": 2.64
+    },
+    "inference_ms": {
+      "mean": 32.53,
+      "median": 32.46,
+      "min": 32.32,
+      "max": 34.05
+    },
+    "segmentation_ms": {
+      "mean": 35.09,
+      "median": 23.61,
+      "min": 18.66,
+      "max": 283.08
+    },
+    "quality_ms": {
+      "mean": 4.22,
+      "median": 4.16,
+      "min": 3.85,
+      "max": 5.22
+    },
+    "severity_ms": {
+      "mean": 2.81,
+      "median": 3.08,
+      "min": 0.03,
+      "max": 3.84
+    },
+    "explanation_ms": {
+      "mean": 6.07,
+      "median": 5.37,
+      "min": 4.83,
+      "max": 8.89
+    },
+    "save_ms": {
+      "mean": 8.56,
+      "median": 8.52,
+      "min": 6.72,
+      "max": 10.52
+    },
+    "total_ms": {
+      "mean": 93.44,
+      "median": 81.83,
+      "min": 71.32,
+      "max": 343.87
+    }
+  },
+  "notifications": {
+    "sent": 12,
+    "suppressed": 12
+  },
+  "suppression_reasons": {
+    "unchanged state (Anthracnose, severity High)": 2,
+    "unchanged state (Cutting Weevil, severity n/a)": 2,
+    "unchanged state (Die Back, severity High)": 2,
+    "unchanged state (Gall Midge, severity n/a)": 2,
+    "healthy result": 3,
+    "unchanged state (Sooty Mould, severity High)": 1
+  },
+  "mock_messages_sent": 12,
+  "database": "data/simulation.db",
+  "database_rows_total": 58,
+  "hard_cases": [
+    {
+      "case": "blank_white.jpg",
+      "expected": "no leaf -> uncertain",
+      "status": "uncertain",
+      "predicted": "Cutting Weevil",
+      "confidence": 0.3698,
+      "reason": "no leaf detected",
+      "warnings": [
+        "severe_blur",
+        "no_leaf"
+      ]
+    },
+    {
+      "case": "random_noise.jpg",
+      "expected": "no leaf / uncertain",
+      "status": "uncertain",
+      "predicted": "Bacterial Canker",
+      "confidence": 0.4486,
+      "reason": "no leaf detected",
+      "warnings": [
+        "no_leaf"
+      ]
+    },
+    {
+      "case": "too_dark.jpg",
+      "expected": "too dark warning",
+      "status": "uncertain",
+      "predicted": "Anthracnose",
+      "confidence": 0.9595,
+      "reason": "no leaf detected",
+      "warnings": [
+        "too_dark",
+        "severe_blur",
+        "no_leaf"
+      ]
+    },
+    {
+      "case": "heavy_blur.jpg",
+      "expected": "blur warning",
+      "status": "uncertain",
+      "predicted": "Anthracnose",
+      "confidence": 0.9854,
+      "reason": "image severely blurred",
+      "warnings": [
+        "severe_blur"
+      ]
+    },
+    {
+      "case": "two_leaves.jpg",
+      "expected": "multiple leaves warning",
+      "status": "uncertain",
+      "predicted": "Anthracnose",
+      "confidence": 1.0,
+      "reason": "more than one leaf/object in the capture area",
+      "warnings": [
+        "multiple_leaves"
+      ]
+    },
+    {
+      "case": "corrupt.jpg",
+      "expected": "error handled (unreadable)",
+      "status": "error-handled",
+      "message": "Image could not be decoded (corrupt or unsupported): corrupt.jpg"
+    },
+    {
+      "case": "notes.txt",
+      "expected": "error handled (unsupported format)",
+      "status": "error-handled",
+      "message": "Unsupported image format '.txt'. Supported: ['.bmp', '.jpeg', '.jpg', '.png', '.webp']"
+    }
+  ],
+  "threshold": 0.9,
+  "threshold_calibrated": false,
+  "threshold_source": "manual",
+  "model_version": "mobilenetv2-20260930-4b376703",
+  "inference_backend": "ai_edge_litert",
+  "runtime_s": 3.5,
+  "status": "PASS"
+}

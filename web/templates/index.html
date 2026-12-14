@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="grid2">
+  <section class="card">
+    <h2>1. Capture</h2>
+    <div class="camera-box">
+      <img id="live" alt="Live camera feed" src="/video_feed">
+      <img id="preview" alt="Captured image" hidden>
+      <div id="camera-msg" class="overlay-msg" hidden></div>
+      <div id="stage-label" class="stage-label">LIVE</div>
+    </div>
+    <div class="buttons">
+      <button id="btn-capture" class="primary">Capture</button>
+      <button id="btn-retake" disabled>Retake</button>
+      <button id="btn-analyze" class="accent" disabled>Analyze</button>
+    </div>
+    <div id="action-msg" class="msg"></div>
+    <details class="guide" open>
+      <summary>Capture guidance</summary>
+      <ul>
+        <li>Place <b>one</b> leaf inside the green frame, on a plain light background.</li>
+        <li>Keep the camera distance fixed (use the stand).</li>
+        <li>Keep lighting diffuse and consistent; avoid glare and hard shadows.</li>
+        <li>Keep the leaf reasonably flat; avoid background clutter.</li>
+      </ul>
+    </details>
+    <details class="guide">
+      <summary>Other options</summary>
+      <form id="upload-form" class="row">
+        <input type="file" id="upload" name="image" accept="image/*">
+        <button type="submit">Analyze file</button>
+      </form>
+      <div class="row">
+        <label for="cam-index">Camera index</label>
+        <input type="number" id="cam-index" min="0" max="9" value="0" style="width:4em">
+        <button id="btn-cam">Switch camera</button>
+      </div>
+    </details>
+  </section>
+
+  <section class="card" id="result-card">
+    <h2>2. Result</h2>
+    <div id="result" class="result empty">No analysis yet. Capture a leaf and press <b>Analyze</b>.</div>
+  </section>
+</div>
+{% endblock %}
+{% block scripts %}
+<script>
+  window.EXPLANATION_TEXT = {{ explanation_text|tojson }};
+  initScanPage();
+</script>
+{% endblock %}
